@@ -1,12 +1,12 @@
 # 孔院·新闻｜砂科大孔院受邀参加“我爱砂拉越”系列庆祝活动
 
-- Route: /insights/swinburne-confucius-institute-joins-i-love-sarawak-celebrations/
+- Route: /insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/
 - Language: zh-CN
 - Type: post
 - Review Status: published
-- Canonical: https://silushangxun.com/insights/swinburne-confucius-institute-joins-i-love-sarawak-celebrations/
+- Canonical: https://silushangxun.com/insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/
 - Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-04T16:05:00+08:00
+- Updated: 2026-12-05T22:10:00+08:00
 - Author: 王乐聪
 - Original Source: https://mp.weixin.qq.com/s/nPpi9830gxa-YsnvBaScRQ
 

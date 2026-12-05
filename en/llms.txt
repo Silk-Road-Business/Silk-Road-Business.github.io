@@ -520,6 +520,10 @@
 
 ## Pages
 
+- [Copyright and republication](https://silushangxun.com/en/copyright/): How we credit sources, handle republication of our work and respond to copyright concerns.
+- [Corrections and updates](https://silushangxun.com/en/corrections/): How readers, companies and sources can request a correction, and how we update our records.
+- [Editorial policy](https://silushangxun.com/en/editorial-policy/): How Silk Road Business selects stories, reviews sources and identifies commercial material.
+- [Fact-checking](https://silushangxun.com/en/fact-checking/): How we check facts, sources and dates before publishing articles and company profiles.
 - [List your company](https://silushangxun.com/en/join/): Apply for a company profile that names its sources. After approval, you choose which details we may publish and whether you’d like introductions to potential partners.
 - [Privacy Notice](https://silushangxun.com/en/privacy/): How company listing application information and website visit statistics are handled, analytics cookie choices, retention and deletion, and how to contact us.
 - [About Silk Road Business](https://silushangxun.com/en/about/): China–Malaysia business news, company profiles and connections.

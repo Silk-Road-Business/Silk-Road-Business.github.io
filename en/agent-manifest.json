@@ -1,7 +1,7 @@
 {
   "schema": "https://bukit.dev/schemas/agent-manifest.v1.json",
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T09:59:00+00:00",
+  "generatedAt": "2026-12-05T14:31:00+00:00",
   "documents": [
     {
       "id": "about",
@@ -16132,6 +16132,134 @@
       "updatedAt": "2026-11-24T02:26:00+00:00"
     },
     {
+      "id": "copyright",
+      "canonicalId": "copyright",
+      "route": "/copyright/",
+      "language": "en",
+      "reviewStatus": "published",
+      "entities": [],
+      "representations": [
+        {
+          "kind": "html",
+          "url": "/en/copyright/"
+        },
+        {
+          "kind": "semantic-html",
+          "url": "/en/copyright/"
+        },
+        {
+          "kind": "json",
+          "url": "/en/content/copyright/index.html.json"
+        },
+        {
+          "kind": "markdown",
+          "url": "/en/content/copyright/index.html.md"
+        },
+        {
+          "kind": "jsonld",
+          "url": "https://silushangxun.com/en/copyright/"
+        }
+      ],
+      "publishedAt": "2026-12-05T14:31:00+00:00",
+      "updatedAt": "2026-12-05T14:31:00+00:00"
+    },
+    {
+      "id": "corrections",
+      "canonicalId": "corrections",
+      "route": "/corrections/",
+      "language": "en",
+      "reviewStatus": "published",
+      "entities": [],
+      "representations": [
+        {
+          "kind": "html",
+          "url": "/en/corrections/"
+        },
+        {
+          "kind": "semantic-html",
+          "url": "/en/corrections/"
+        },
+        {
+          "kind": "json",
+          "url": "/en/content/corrections/index.html.json"
+        },
+        {
+          "kind": "markdown",
+          "url": "/en/content/corrections/index.html.md"
+        },
+        {
+          "kind": "jsonld",
+          "url": "https://silushangxun.com/en/corrections/"
+        }
+      ],
+      "publishedAt": "2026-12-05T14:31:00+00:00",
+      "updatedAt": "2026-12-05T14:31:00+00:00"
+    },
+    {
+      "id": "editorial-policy",
+      "canonicalId": "editorial-policy",
+      "route": "/editorial-policy/",
+      "language": "en",
+      "reviewStatus": "published",
+      "entities": [],
+      "representations": [
+        {
+          "kind": "html",
+          "url": "/en/editorial-policy/"
+        },
+        {
+          "kind": "semantic-html",
+          "url": "/en/editorial-policy/"
+        },
+        {
+          "kind": "json",
+          "url": "/en/content/editorial-policy/index.html.json"
+        },
+        {
+          "kind": "markdown",
+          "url": "/en/content/editorial-policy/index.html.md"
+        },
+        {
+          "kind": "jsonld",
+          "url": "https://silushangxun.com/en/editorial-policy/"
+        }
+      ],
+      "publishedAt": "2026-12-05T14:31:00+00:00",
+      "updatedAt": "2026-12-05T14:31:00+00:00"
+    },
+    {
+      "id": "fact-checking",
+      "canonicalId": "fact-checking",
+      "route": "/fact-checking/",
+      "language": "en",
+      "reviewStatus": "published",
+      "entities": [],
+      "representations": [
+        {
+          "kind": "html",
+          "url": "/en/fact-checking/"
+        },
+        {
+          "kind": "semantic-html",
+          "url": "/en/fact-checking/"
+        },
+        {
+          "kind": "json",
+          "url": "/en/content/fact-checking/index.html.json"
+        },
+        {
+          "kind": "markdown",
+          "url": "/en/content/fact-checking/index.html.md"
+        },
+        {
+          "kind": "jsonld",
+          "url": "https://silushangxun.com/en/fact-checking/"
+        }
+      ],
+      "publishedAt": "2026-12-05T14:31:00+00:00",
+      "updatedAt": "2026-12-05T14:31:00+00:00"
+    },
+    {
       "id": "market-watch",
       "canonicalId": "market-watch",
       "route": "/insights/category/market-watch/",
@@ -16451,7 +16579,7 @@
       "route": "/",
       "language": "en",
       "kind": "home",
-      "lastModified": "2026-12-04T07:29:00+00:00",
+      "lastModified": "2026-12-05T14:31:00+00:00",
       "representations": [
         {
           "kind": "html",

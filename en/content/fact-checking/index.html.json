@@ -1,0 +1,39 @@
+{
+  "id": "fact-checking",
+  "slug": "fact-checking",
+  "canonicalUrlKey": "fact-checking",
+  "route": "/en/fact-checking/",
+  "title": "Fact-checking",
+  "summary": "How we check facts, sources and dates before publishing articles and company profiles.",
+  "body": "\u003Ch2\u003EWhat we check\u003C/h2\u003E\n\u003Cp\u003EWe check company names, countries or regions, industries, business capabilities, source links, publication and review dates, and the dates when company profiles were verified. We also check other facts that could affect a reader\u2019s judgment.\u003C/p\u003E\n\u003Ch2\u003EHow we verify information\u003C/h2\u003E\n\u003Cp\u003EEditors consult original sources and public records first. For company profiles, we compare company submissions with public webpages and editorial verification records. When we cannot confirm a claim, we qualify it, explain its source or leave it unpublished.\u003C/p\u003E\n\u003Ch2\u003EReview and verification dates\u003C/h2\u003E\n\u003Cp\u003EAn article\u2019s review date comes from its ReviewedAt field. A company profile\u2019s verification date comes from its VerifiedAt field. The date a source was last edited cannot serve as either date.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "page",
+  "collection": "pages",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-12-05T14:31:00+00:00",
+  "updatedAt": "2026-12-05T14:31:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "fact-checking",
+      "targetType": "content",
+      "targetId": "fact-checking"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/fact-checking/"
+}

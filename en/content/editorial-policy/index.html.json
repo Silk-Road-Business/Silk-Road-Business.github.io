@@ -1,0 +1,39 @@
+{
+  "id": "editorial-policy",
+  "slug": "editorial-policy",
+  "canonicalUrlKey": "editorial-policy",
+  "route": "/en/editorial-policy/",
+  "title": "Editorial policy",
+  "summary": "How Silk Road Business selects stories, reviews sources and identifies commercial material.",
+  "body": "\u003Ch2\u003EWhat we cover\u003C/h2\u003E\n\u003Cp\u003EWe cover China\u2013Malaysia trade and investment, company news, cross-border services, industry opportunities, tourism business, public policy and market developments. We select stories that fit this remit and do not create unrelated pages to attract search traffic.\u003C/p\u003E\n\u003Ch2\u003EOur sources\u003C/h2\u003E\n\u003Cp\u003EReaders should be able to trace the information in our articles and company profiles. We give priority to official announcements, companies\u2019 public statements, regulators\u2019 and institutions\u2019 public records, original reporting and verifiable information supplied directly by companies.\u003C/p\u003E\n\u003Ch2\u003ECommercial material\u003C/h2\u003E\n\u003Cp\u003EWe may publish company listings, company news, project opportunities and service descriptions. We identify the source and make clear what the information covers. A listing carries no commercial endorsement. Readers should conduct their own due diligence before a transaction.\u003C/p\u003E\n\u003Ch2\u003EHeadlines and summaries\u003C/h2\u003E\n\u003Cp\u003EHeadlines, summaries and search descriptions should reflect the facts on the page. We avoid unsupported claims of market leadership, exclusivity or official designation, and promises of financial returns.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "page",
+  "collection": "pages",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-12-05T14:31:00+00:00",
+  "updatedAt": "2026-12-05T14:31:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "editorial-policy",
+      "targetType": "content",
+      "targetId": "editorial-policy"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/editorial-policy/"
+}

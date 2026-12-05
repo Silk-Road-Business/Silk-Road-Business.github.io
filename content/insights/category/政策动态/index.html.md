@@ -12,4 +12,4 @@
 ## Body
 
 - [沙巴推动能源转型与总体规划 哈芝芝：2035年再生能源占比达50%](</insights/sabah-energy-transition-master-plan-hajiji-targets-50-renewable-energy-by-2035/>)
-- [马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值](</insights/malaysia-east-coast-rail-link-logistics-hub-targets-900-billion-ringgit-2047/>)
+- [马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值](</insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/>)

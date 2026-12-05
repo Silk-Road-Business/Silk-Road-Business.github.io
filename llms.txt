@@ -1046,6 +1046,10 @@
 
 ## Pages
 
+- [Copyright and republication](https://silushangxun.com/en/copyright/): How we credit sources, handle republication of our work and respond to copyright concerns.
+- [Corrections and updates](https://silushangxun.com/en/corrections/): How readers, companies and sources can request a correction, and how we update our records.
+- [Editorial policy](https://silushangxun.com/en/editorial-policy/): How Silk Road Business selects stories, reviews sources and identifies commercial material.
+- [Fact-checking](https://silushangxun.com/en/fact-checking/): How we check facts, sources and dates before publishing articles and company profiles.
 - [List your company](https://silushangxun.com/en/join/): Apply for a company profile that names its sources. After approval, you choose which details we may publish and whether you’d like introductions to potential partners.
 - [Privacy Notice](https://silushangxun.com/en/privacy/): How company listing application information and website visit statistics are handled, analytics cookie choices, retention and deletion, and how to contact us.
 - [About Silk Road Business](https://silushangxun.com/en/about/): China–Malaysia business news, company profiles and connections.
@@ -1073,15 +1077,15 @@
 - [安华主持2026大马色彩节开幕　吸引逾700国际游客赴马体验多元文化](https://silushangxun.com/insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/): 首相安华在独立广场主持2026大马色彩节开幕暨大游行，活动汇集3500名舞蹈员，并吸引超过700名国际游客体验马来西亚多元文化。
 - [80多年后，跟着郁达夫的文字重走马六甲](https://silushangxun.com/insights/retracing-malacca-through-yu-dafu-writings/): 文章以郁达夫1940年南洋游记为线索，重走从吉隆坡到马六甲的旅程，串联橡胶园、古城遗迹、鸡场街夜市与河上灯影，展现文学记忆与今日旅行的交汇。
 - [AirTrunk柔佛项目筹94亿令吉贷款 AI数据中心陷举债竞赛](https://silushangxun.com/insights/airtrunk-johor-data-center-9-billion-loan/): 黑石集团旗下AirTrunk为柔佛数据中心项目敲定约94亿令吉贷款，反映AI基础设施扩张推高融资需求与债务风险，国际资本仍看好大马区域枢纽潜力。
+- [马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值](https://silushangxun.com/insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/): 马来西亚东海岸铁路计划预计2047年为大马GDP累计贡献800至900亿令吉，沿线吉兰丹、登嘉楼、彭亨将打造物流枢纽，推动东西海岸均衡发展。
 - [拥50年工业底蕴　马六甲可成半导体重镇](https://silushangxun.com/insights/malacca-semiconductor-hub-industrial-legacy/): 马来西亚上市公司联合会总会长苏进权指出，马六甲凭借50年工业底蕴和半导体生态，可进一步把握工业算力与数据中心带来的新机遇，构建绿色智能产业生态。
-- [马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值](https://silushangxun.com/insights/malaysia-east-coast-rail-link-logistics-hub-targets-900-billion-ringgit-2047/): 马来西亚东海岸铁路计划预计2047年为大马GDP累计贡献800至900亿令吉，沿线吉兰丹、登嘉楼、彭亨将打造物流枢纽，推动东西海岸均衡发展。
 - [马来西亚的甜，不止一种颜色](https://silushangxun.com/insights/malaysias-sweetness-beyond-one-color/): 马来西亚的甜品种类丰富，从煎蕊（Cendol）、甜味印度煎饼到双层糯米糕和巧克力饼干蛋糕，展现多元文化融合下的饮食风味。
 - [全利资源在霹雳半港建设总投资高达13亿令吉的创意食品工业园](https://silushangxun.com/insights/ql-resources-13-billion-innofood-park-perak/): 全利资源在霹雳半港建设总投资13亿令吉的创意食品工业园，计划10年内将年产能从5万吨提升至18万吨，打造未来的永续蛋白食品制造基地。
 - [沙巴推动能源转型与总体规划 哈芝芝：2035年再生能源占比达50%](https://silushangxun.com/insights/sabah-energy-transition-master-plan-hajiji-targets-50-renewable-energy-by-2035/): 沙巴首席部长哈芝芝诺宣布，州政府透过「沙巴能源路线图与总体规划2040」推动再生能源发展，目标2035年再生能源占全州发电容量50%，目前再生能源发电量约307兆瓦，占比16%。
 - [欧阳玉靖大使出席中国—马来西亚旅游对话](https://silushangxun.com/insights/ambassador-ouyang-yujing-attends-china-malaysia-tourism-dialogue/): 7月22日，中国—马来西亚旅游对话在兰卡威举行，两国政府旅游部门及业界代表300余人出席。与会方提出加强航班联通和旅游合作，推动双向客流与人文交流。
 - [中国—东盟旅游对话在马来西亚兰卡威举行](https://silushangxun.com/insights/china-asean-tourism-dialogue-held-in-langkawi-malaysia/): 7月22日，中国—东盟旅游对话在兰卡威举行，政府旅游部门和业界代表300余人参加。各方提出加强互联互通、可持续发展、旅游安全与创新合作，共促区域旅游繁荣。
 - [重庆轨道交通与马来西亚Prasarana签署合作备忘，运营体系国际输出](https://silushangxun.com/insights/chongqing-rail-transit-and-malaysia-prasarana-sign-operations-mou/): 重庆轨道交通与马来西亚国家基建公司签署合作备忘录，围绕单轨运营管理、资产管理、预测性维修、数字化运营和人才培养开展合作，显示中国轨道交通国际化正从工程建设走向运营体系输出。
-- [孔院·新闻｜砂科大孔院受邀参加“我爱砂拉越”系列庆祝活动](https://silushangxun.com/insights/swinburne-confucius-institute-joins-i-love-sarawak-celebrations/): 砂拉越科技大学孔子学院受邀参与“我爱砂拉越”庆祝活动，以书法和剪纸工作坊服务当地学生。活动展现多元文化交流活力，进一步增进青年对中华文化的了解与兴趣。
+- [孔院·新闻｜砂科大孔院受邀参加“我爱砂拉越”系列庆祝活动](https://silushangxun.com/insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/): 砂拉越科技大学孔子学院受邀参与“我爱砂拉越”庆祝活动，以书法和剪纸工作坊服务当地学生。活动展现多元文化交流活力，进一步增进青年对中华文化的了解与兴趣。
 - [马来西亚豫商联合会协办中医针灸分享暨义诊活动](https://silushangxun.com/insights/malaysia-henan-association-traditional-chinese-medicine-acupuncture-clinic/): 马中友好协会主办、马来西亚豫商联合会协办的中医针灸分享暨义诊活动在吉隆坡举行，为社区居民提供健康咨询、针灸体验与中医养生知识讲解，推动中马民间健康文化交流。
 - [福隆港与武吉丁宜法国村：两处马来西亚高原旅行线索](https://silushangxun.com/insights/escape-malaysia-for-a-cool-summer/): 从自然观察与主题建筑认识两处目的地；原图天气、车程和票价属于历史信息，出行前需查询现行安排。
 - [人手一份Roti tisu拍照打卡 网民：马来西亚印度煎饼之乱](https://silushangxun.com/insights/roti-tisu-viral-among-chinese-tourists-malaysia/): 马来西亚常见的Roti tisu因中国游客打卡而走红，双峰塔附近嘛嘛档成为热门拍照点，也引发本地网民对小红书旅游潮与消费文化的热议。

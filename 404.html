@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
+  <title>页面未找到 ｜ 丝路商讯</title>
+  <script id="srbiz-404-locale">
+    if (/^\/en(?:\/|$)/.test(location.pathname)) {
+      document.documentElement.lang = 'en';
+      document.title = 'Page not found | Silk Road Business';
+    }
+  </script>
   <meta charset="UTF-8"><!-- bukit:analytics:google-consent:default:head:start -->
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -15,13 +22,12 @@ gtag('consent', 'default', {
 </script>
 <!-- bukit:analytics:google-consent:default:head:end --><!-- bukit:analytics:google-analytics:G-MCQMG3QT3X:head:start -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MCQMG3QT3X"></script>
-<script data-bukit-page-title="页面未找到 ｜ 丝路商讯">
+<script>
 gtag('js', new Date());
 (function(s){var t=s.getAttribute('data-bukit-page-title');gtag('config', 'G-MCQMG3QT3X', t===null?{}:{'page_title':t});})(document.currentScript);
 </script>
 <!-- bukit:analytics:google-analytics:G-MCQMG3QT3X:head:end -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>页面未找到 ｜ 丝路商讯</title>
   <meta name="description" content="无法找到您访问的丝路商讯页面，请返回首页或继续浏览商务资讯与企业资源。" data-en="This page doesn't exist. Go home or browse the news.">
   <meta name="robots" content="noindex,follow">
   <meta name="sitemap" content="exclude">
@@ -100,20 +106,30 @@ gtag('js', new Date());
         <div><h3 class="footer-heading" data-en="Contact">联系合作</h3><a href="/contact/" data-en-href="/en/contact/" data-en="Contact us">联系我们</a><a href="/about/" data-en-href="/en/about/" data-en="About the platform">关于平台</a><a href="/join/" data-en-href="/en/join/" data-en="List your company">提交企业资料</a><a href="/privacy/" data-en-href="/en/privacy/" data-en="Privacy Notice">隐私声明</a><button class="footer-link-button" type="button" data-consent-settings hidden data-en="Cookie settings">Cookie 设置</button></div>
       </div>
       <div class="footer-bottom">
+        <nav class="footer-trust" aria-label="编辑与版权" data-en-label="Editorial policies and copyright">
+          <a href="/editorial-policy/" data-en-href="/en/editorial-policy/" data-en="Editorial policy">编辑政策</a>
+          <a href="/fact-checking/" data-en-href="/en/fact-checking/" data-en="Fact-checking">事实核查</a>
+          <a href="/corrections/" data-en-href="/en/corrections/" data-en="Corrections">更正与更新</a>
+          <a href="/copyright/" data-en-href="/en/copyright/" data-en="Copyright">版权与转载</a>
+        </nav>
         © <span data-copyright-year>2026</span> <span data-en="Silk Road Business">丝路商讯</span>
         · Powered by <a href="https://github.com/ALi365-SDN-BHD/Bukit" target="_blank" rel="noopener">bukit</a>
       </div>
     </div>
   </footer>
 
+  <script type="application/json" id="srbiz-ui-en">{
+    "js_consent_accepted": "Analytics cookies accepted. You can change your choice anytime in Cookie settings in the footer.",
+    "js_consent_rejected": "Analytics cookies declined. Basic visit statistics without cookies are still sent.",
+    "js_consent_unchanged": "Cookie settings unchanged."
+  }</script>
   <script>
     (function () {
-      if (!/^\/en(\/|$)/.test(location.pathname)) {
+      if (document.documentElement.lang !== 'en') {
         document.querySelectorAll('[data-zh-only]').forEach(function (n) { n.hidden = false; });
         return;
       }
-      document.documentElement.lang = 'en';
-      document.title = 'Page not found | Silk Road Business';
+      document.getElementById('srbiz-ui-en').id = 'srbiz-ui';
       document.querySelectorAll('[data-zh-only]').forEach(function (n) { n.remove(); });
       document.querySelectorAll('[data-en-hide]').forEach(function (n) { n.remove(); });
       document.querySelectorAll('[data-en-href]').forEach(function (n) { n.setAttribute('href', n.getAttribute('data-en-href')); });

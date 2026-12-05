@@ -1,12 +1,12 @@
 # 马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值
 
-- Route: /insights/malaysia-east-coast-rail-link-logistics-hub-targets-900-billion-ringgit-2047/
+- Route: /insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/
 - Language: zh-CN
 - Type: post
 - Review Status: published
-- Canonical: https://silushangxun.com/insights/malaysia-east-coast-rail-link-logistics-hub-targets-900-billion-ringgit-2047/
+- Canonical: https://silushangxun.com/insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/
 - Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-04T11:10:00+08:00
+- Updated: 2026-12-05T22:10:00+08:00
 - Author: 马来西亚建筑通
 - Original Source: https://mp.weixin.qq.com/s/dbe7EgguiecPqPb4t1Lybw
 

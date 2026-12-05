@@ -651,7 +651,7 @@ html[lang="en"] .hero::after {
   gap: 18px;
 }
 
-/* Three value cards (English omits one) fill the row; :where keeps the
+/* Three value cards fill the row; :where keeps the
    specificity of .value-grid so the 980px and 720px rules still apply. */
 .value-grid:where(:has(> :nth-child(3):last-child)) {
   grid-template-columns: repeat(3, 1fr);
@@ -1112,7 +1112,7 @@ html[lang="en"] .hero::after {
   font-size: 14px;
 }
 
-/* Editorial-trust pages (Chinese only for now; English leaves footer_trust_links empty). */
+/* Editorial policies and copyright. */
 .footer-trust {
   display: flex;
   flex-wrap: wrap;
