@@ -1,7 +1,7 @@
 {
   "schema": "https://bukit.dev/schemas/agent-manifest.v1.json",
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T15:17:00+00:00",
+  "generatedAt": "2026-12-05T15:41:00+00:00",
   "documents": [
     {
       "id": "about",
@@ -26849,7 +26849,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:09:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:41:00+00:00"
     },
     {
       "id": "press-metal-aluminium-holdings",
@@ -32923,7 +32923,7 @@
         }
       ],
       "publishedAt": "2026-07-26T00:00:00+08:00",
-      "updatedAt": "2026-11-24T03:40:00+00:00"
+      "updatedAt": "2026-12-05T15:41:00+00:00"
     },
     {
       "id": "\u5E02\u573A\u89C2\u5BDF",
@@ -33270,7 +33270,7 @@
         }
       ],
       "publishedAt": "2026-07-17T00:00:00+08:00",
-      "updatedAt": "2026-11-25T14:26:00+00:00"
+      "updatedAt": "2026-12-05T15:41:00+00:00"
     },
     {
       "id": "four-malaysia-restaurants-loved-by-celebrities",
@@ -33750,7 +33750,7 @@
         }
       ],
       "publishedAt": "2026-07-18T00:00:00+08:00",
-      "updatedAt": "2026-11-25T14:25:00+00:00"
+      "updatedAt": "2026-12-05T15:41:00+00:00"
     },
     {
       "id": "skygate-nhj-perai-opening-20260904",

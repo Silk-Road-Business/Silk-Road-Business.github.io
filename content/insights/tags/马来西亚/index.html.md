@@ -19,4 +19,4 @@
 - [马来西亚COSH展览9月14日举行，涵盖防护用品与工作场所技术](</insights/cosh-kuala-lumpur-2026/>)
 - [亿滋莎阿南9000万令吉巧克力原料设施启用](</insights/mondelez-shah-alam-rm90-million-crumb-tower/>)
 - [80多年后，跟着郁达夫的文字重走马六甲](</insights/retracing-malacca-through-yu-dafu-writings/>)
-- [安华主持2026大马色彩节开幕　吸引逾700国际游客赴马体验多元文化](</insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/>)
+- [安华主持2026大马色彩节开幕，逾700名国际游客参与](</insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/>)

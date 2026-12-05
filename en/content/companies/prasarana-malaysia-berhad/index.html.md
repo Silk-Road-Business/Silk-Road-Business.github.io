@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/prasarana-malaysia-berhad/
 - Published: 2026-11-25T23:09:00+08:00
-- Updated: 2026-11-25T23:19:00+08:00
+- Updated: 2026-12-05T23:41:00+08:00
 
 Prasarana Malaysia Berhad is a public transport group wholly owned by the Government of Malaysia, covering urban rail, bus operations, and management and engineering consultancy. This entry is compiled from official public information.
 

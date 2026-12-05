@@ -12,7 +12,7 @@
 ## Body
 
 - [80多年后，跟着郁达夫的文字重走马六甲](</insights/retracing-malacca-through-yu-dafu-writings/>)
-- [安华主持2026大马色彩节开幕　吸引逾700国际游客赴马体验多元文化](</insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/>)
+- [安华主持2026大马色彩节开幕，逾700名国际游客参与](</insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/>)
 - [马来西亚的甜，不止一种颜色](</insights/malaysias-sweetness-beyond-one-color/>)
 - [中国—东盟旅游对话在马来西亚兰卡威举行](</insights/china-asean-tourism-dialogue-held-in-langkawi-malaysia/>)
 - [欧阳玉靖大使出席中国—马来西亚旅游对话](</insights/ambassador-ouyang-yujing-attends-china-malaysia-tourism-dialogue/>)

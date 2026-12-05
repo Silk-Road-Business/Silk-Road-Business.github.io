@@ -1,4 +1,4 @@
-# 安华主持2026大马色彩节开幕　吸引逾700国际游客赴马体验多元文化
+# 安华主持2026大马色彩节开幕，逾700名国际游客参与
 
 - Route: /insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/
 - Language: zh-CN
@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/
 - Published: 2026-07-26T00:00:00+08:00
-- Updated: 2026-11-24T11:40:00+08:00
+- Updated: 2026-12-05T23:41:00+08:00
 - Author: 王思琦
 - Original Source: https://www.orientaldaily.com.my/news/nation/2026/07/26/835835
 

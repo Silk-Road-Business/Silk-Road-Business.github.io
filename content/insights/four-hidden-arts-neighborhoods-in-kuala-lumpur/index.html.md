@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/four-hidden-arts-neighborhoods-in-kuala-lumpur/
 - Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-11-25T22:26:00+08:00
+- Updated: 2026-12-05T23:41:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/tyvvZNYIJGI3tsr6vthrPw
 
