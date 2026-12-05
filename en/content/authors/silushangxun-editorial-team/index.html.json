@@ -1,0 +1,39 @@
+{
+  "id": "silushangxun-editorial-team",
+  "slug": "silushangxun-editorial-team",
+  "canonicalUrlKey": "silushangxun-editorial-team",
+  "route": "/en/authors/silushangxun-editorial-team/",
+  "title": "Silk Road Business Editorial Team",
+  "summary": "We research, verify and edit China\u2013Malaysia business news.",
+  "body": "",
+  "language": "en",
+  "type": "page",
+  "collection": "authors",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-21T08:16:00+00:00",
+  "updatedAt": "2026-11-24T02:27:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "silushangxun-editorial-team",
+      "targetType": "content",
+      "targetId": "silushangxun-editorial-team"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/authors/silushangxun-editorial-team/"
+}

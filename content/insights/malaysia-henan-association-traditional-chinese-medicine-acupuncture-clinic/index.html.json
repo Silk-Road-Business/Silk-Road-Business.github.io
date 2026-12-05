@@ -19,7 +19,7 @@
   "authorType": "Organization",
   "organization": null,
   "publishedAt": "2026-07-22T00:00:00+08:00",
-  "updatedAt": "2026-09-09T13:09:00+00:00",
+  "updatedAt": "2026-11-24T03:40:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": "https://mp.weixin.qq.com/s/4NcwrxbaUyyYJjepBhPVCQ",
@@ -30,7 +30,14 @@
   "credibilityScore": null,
   "qualityFlags": [],
   "entities": [],
-  "relations": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "malaysia-henan-association-traditional-chinese-medicine-acupuncture-clinic",
+      "targetType": "content",
+      "targetId": "malaysia-henan-association-traditional-chinese-medicine-acupuncture-clinic"
+    }
+  ],
   "media": [
     {
       "kind": "image",

@@ -1,0 +1,45 @@
+{
+  "id": "yaygo-entertainment-sdn-bhd",
+  "slug": "yaygo-entertainment-sdn-bhd",
+  "canonicalUrlKey": "yaygo-entertainment-sdn-bhd",
+  "route": "/en/companies/yaygo-entertainment-sdn-bhd/",
+  "title": "Yaygo Entertainment Sdn. Bhd.",
+  "summary": "Yaygo Entertainment Sdn. Bhd. is listed as an affiliate member in the China Enterprises Chamber of Commerce in Malaysia affiliate member directory for 2026. The directory lists its industry as culture, sports and entertainment.",
+  "body": "\u003Cp\u003EYaygo Entertainment Sdn. Bhd. is listed as an affiliate member in the China Enterprises Chamber of Commerce in Malaysia affiliate member directory for 2026. The directory lists its industry as culture, sports and entertainment.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, affiliate member directory (uploaded September 2026). This review covered the company name and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-26T04:27:00+00:00",
+  "updatedAt": "2026-11-26T06:20:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "yaygo-entertainment-sdn-bhd",
+      "targetType": "content",
+      "targetId": "yaygo-entertainment-sdn-bhd"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u8054\u7CFB\u4F1A\u5458\u901A\u8BAF\u5F55\uFF082026\u5E749\u6708\u4E0A\u4F20\uFF09",
+      "targetType": "source",
+      "targetId": "ceccm-affiliate-2026-09"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/companies/yaygo-entertainment-sdn-bhd/"
+}

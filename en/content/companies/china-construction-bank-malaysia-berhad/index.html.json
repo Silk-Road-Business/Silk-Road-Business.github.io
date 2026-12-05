@@ -1,0 +1,45 @@
+{
+  "id": "china-construction-bank-malaysia-berhad",
+  "slug": "china-construction-bank-malaysia-berhad",
+  "canonicalUrlKey": "china-construction-bank-malaysia-berhad",
+  "route": "/en/companies/china-construction-bank-malaysia-berhad/",
+  "title": "China Construction Bank (Malaysia) Berhad",
+  "summary": "China Construction Bank (Malaysia) Berhad is listed as a vice-president unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as finance.",
+  "body": "\u003Cp\u003EChina Construction Bank (Malaysia) Berhad is listed as a vice-president unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as finance.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, committee directory (published November 2026). This review covered the company name, position and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-25T15:51:00+00:00",
+  "updatedAt": "2026-11-26T05:56:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "china-construction-bank-malaysia-berhad",
+      "targetType": "content",
+      "targetId": "china-construction-bank-malaysia-berhad"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\uFF082026\u5E7411\u6708\u53D1\u5E03\uFF09",
+      "targetType": "source",
+      "targetId": "ceccm-committee-2026-11"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/companies/china-construction-bank-malaysia-berhad/"
+}

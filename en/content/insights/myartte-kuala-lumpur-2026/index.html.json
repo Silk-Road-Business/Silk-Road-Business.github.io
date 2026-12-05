@@ -1,0 +1,75 @@
+{
+  "id": "myartte-kuala-lumpur-2026",
+  "slug": "myartte-kuala-lumpur-2026",
+  "canonicalUrlKey": "myartte-kuala-lumpur-2026",
+  "route": "/en/insights/myartte-kuala-lumpur-2026/",
+  "title": "MyARTTE 2026 road and traffic technology expo to open in Kuala Lumpur",
+  "summary": "Road and traffic technology expo at MITEC, Kuala Lumpur, 30 Sep\u20132 Oct.",
+  "body": "\u003Cfigure\u003E\u003Cimg src=\u0022/en/assets/uploads/8007300fac5758bc8142a86f079f7893de11542043f32e173371cf93f54132dc.webp\u0022 alt=\u0022Road technology model demonstration scene; AI-generated illustration, not a photo of the MyARTTE venue or a real road deployment.\u0022 /\u003E\u003Cfigcaption\u003ERoad technology model demonstration scene; AI-generated illustration, not a photo of the MyARTTE venue or a real road deployment.\u003C/figcaption\u003E\u003C/figure\u003E\n\u003Cp\u003EThe MyARTTE 2026 road and traffic technology expo will be held from 30 September to 2 October 2026 at the Malaysia International Trade and Exhibition Centre (MITEC) in Kuala Lumpur. Themes include intelligent transport, road maintenance and parking technology, spanning traffic equipment, system integration and engineering services.\u003C/p\u003E\n\u003Ch2\u003ERoad engineering and operations technology under one roof\u003C/h2\u003E\n\u003Cp\u003EThe conference and exhibition themes listed on the MyARTTE website cover road and highway construction, tunnels and bridges, road safety and monitoring, traffic management and intelligent transport systems, as well as technology transformation, asset management and maintenance, and parking technology.\u003C/p\u003E\n\u003Cp\u003EFor companies working in road engineering, traffic equipment or system integration, these categories can serve as an entry point for looking up exhibition information. Companies can start from their own products and services, check the matching themes, exhibitor information and event schedule, and then decide whom to approach.\u003C/p\u003E\n\u003Ch2\u003ESeparate entries for the conference and the exhibition\u003C/h2\u003E\n\u003Cp\u003EThe event website provides separate entries for conference passes and visitor passes, and lists contact channels for exhibiting and sponsorship.\u003C/p\u003E\n\u003Cp\u003ECompanies planning to exhibit can ask the organiser for the 2026 exhibition package, booth arrangements and service list; companies planning to visit can check visitor registration and the conference programme before deciding which sessions to join.\u003C/p\u003E\n\u003Ch2\u003EWhat companies should watch\u003C/h2\u003E\n\u003Cp\u003ECompanies offering road monitoring, traffic management or parking systems can prepare their application scenarios, interface requirements and service scope in advance, so they can explain their solutions to potential partners.\u003C/p\u003E\n\u003Cp\u003ECross-border exhibitors arranging staff and equipment can confirm the detailed schedule, sample move-in conditions and display requirements with the organiser, and check the route to the venue through MITEC channels. Business meetings can then focus on product scope, implementation conditions and local support arrangements.\u003C/p\u003E\n\u003Cp\u003EInformation checked on 13 September 2026.\u003C/p\u003E\n\u003Ch2\u003ESources\u003C/h2\u003E\n\u003Cul\u003E\n\u003Cli\u003EMyARTTE Malaysia: 2026 event website\u003C/li\u003E\n\u003Cli\u003EMalaysia International Trade and Exhibition Centre: event calendar\u003C/li\u003E\n\u003C/ul\u003E\n",
+  "language": "en",
+  "type": "post",
+  "collection": "posts",
+  "tags": [
+    "Malaysia",
+    "Digital Economy"
+  ],
+  "sections": [],
+  "author": "Silk Road Business Editorial Team",
+  "authorType": "Organization",
+  "organization": null,
+  "publishedAt": "2026-09-13T00:00:00+08:00",
+  "updatedAt": "2026-11-25T13:14:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": "https://www.artte.com.my/",
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "myartte-kuala-lumpur-2026",
+      "targetType": "content",
+      "targetId": "myartte-kuala-lumpur-2026"
+    },
+    {
+      "type": "authored-by",
+      "target": "Silk Road Business Editorial Team",
+      "targetType": "author",
+      "targetId": "silushangxun-editorial-team"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9AMyARTTE\uFF1A2026\u6D3B\u52A8\u5B98\u7F51",
+      "targetType": "source",
+      "targetId": "p1-51a3525e8d8e532a"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u56FD\u9645\u8D38\u6613\u4E0E\u5C55\u89C8\u4E2D\u5FC3\uFF1A\u6D3B\u52A8\u65E5\u5386",
+      "targetType": "source",
+      "targetId": "p1-220b8b7dbaa67aea"
+    },
+    {
+      "type": "primary-source",
+      "target": "\u9A6C\u6765\u897F\u4E9AMyARTTE\uFF1A2026\u6D3B\u52A8\u5B98\u7F51",
+      "targetType": "source",
+      "targetId": "p1-51a3525e8d8e532a"
+    }
+  ],
+  "media": [
+    {
+      "kind": "image",
+      "url": "/en/assets/uploads/8007300fac5758bc8142a86f079f7893de11542043f32e173371cf93f54132dc.webp",
+      "alt": "Road technology model demonstration scene (AI-generated illustration)",
+      "caption": null,
+      "description": null,
+      "license": null
+    }
+  ],
+  "canonical": "https://silushangxun.com/en/insights/myartte-kuala-lumpur-2026/"
+}

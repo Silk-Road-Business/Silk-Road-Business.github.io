@@ -15,7 +15,7 @@
   "authorType": null,
   "organization": null,
   "publishedAt": "2026-07-25T18:11:00+00:00",
-  "updatedAt": "2026-07-25T18:11:00+00:00",
+  "updatedAt": "2026-11-21T08:04:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -26,7 +26,14 @@
   "credibilityScore": null,
   "qualityFlags": [],
   "entities": [],
-  "relations": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "copyright",
+      "targetType": "content",
+      "targetId": "copyright"
+    }
+  ],
   "media": [],
   "canonical": "https://silushangxun.com/copyright/"
 }

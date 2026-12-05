@@ -1,11 +1,13 @@
 (() => {
+  const uiText = (key, fallback) => { try { const node = document.getElementById('srbiz-ui'); const data = node ? JSON.parse(node.textContent) : {}; return data[key] || fallback; } catch (_) { return fallback; } };
   const root = document.querySelector('[data-share]');
   const canonical = document.querySelector('link[rel="canonical"]');
   if (!root || !canonical) return;
   let url;
   try { url = new URL(canonical.href); } catch { return; }
   if (url.protocol !== 'https:') return;
-  const title = document.querySelector('h1').textContent.trim();
+  const heading = document.querySelector('h1');
+  const title = heading ? heading.textContent.trim() : document.title;
   const data = { title, url: url.href };
   const status = root.querySelector('[data-share-status]');
   const fallback = root.querySelector('[data-share-fallback]');
@@ -14,7 +16,7 @@
     fallback.value = url.href;
     fallback.focus();
     fallback.select();
-    status.textContent = '请复制下方网址。';
+    status.textContent = uiText('js_share_manual', '请复制下方网址。');
   };
   root.querySelector('.page-share__actions').hidden = false;
   root.querySelector('[data-share-facebook]').href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url.href);
@@ -22,7 +24,7 @@
   root.querySelector('[data-share-copy]').addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(url.href);
-      status.textContent = '链接已复制';
+      status.textContent = uiText('js_share_copied', '链接已复制');
       const copy = root.querySelector('[data-share-copy]');
       copy.classList.add('is-copied');
       clearTimeout(copy.resetTimer);
@@ -53,7 +55,7 @@
       new QRCode(output, { text: url.href, width: 192, height: 192, correctLevel: QRCode.CorrectLevel.M });
       ready = true;
     } catch {
-      output.textContent = '二维码暂不可用，请复制链接。';
+      output.textContent = uiText('js_qr_unavailable', '二维码暂不可用，请复制链接。');
     }
   });
 })();

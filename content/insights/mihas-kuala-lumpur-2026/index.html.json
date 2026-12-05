@@ -18,7 +18,7 @@
   "authorType": "Organization",
   "organization": null,
   "publishedAt": "2026-09-13T00:00:00+08:00",
-  "updatedAt": "2026-09-13T14:18:00+00:00",
+  "updatedAt": "2026-11-25T13:14:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": "https://www.matrade.gov.my/ms/about-matrade/press-release/matrade-appoints-new-event-management-team-to-elevate-mihas-as-the-world-s-premier-halal-trade-showcase",
@@ -30,6 +30,12 @@
   "qualityFlags": [],
   "entities": [],
   "relations": [
+    {
+      "type": "translation-of",
+      "target": "mihas-kuala-lumpur-2026",
+      "targetType": "content",
+      "targetId": "mihas-kuala-lumpur-2026"
+    },
     {
       "type": "authored-by",
       "target": "\u4E1D\u8DEF\u5546\u8BAF\u7F16\u8F91\u90E8",

@@ -1,0 +1,45 @@
+{
+  "id": "gamuda",
+  "slug": "gamuda",
+  "canonicalUrlKey": "gamuda",
+  "route": "/en/companies/gamuda/",
+  "title": "Gamuda",
+  "summary": "Gamuda is a constituent of the FTSE Bursa Malaysia KLCI and is listed among its ten largest constituents in the FTSE Russell factsheet (data as at 30 November 2026).",
+  "body": "\u003Cp\u003EGamuda is a constituent of the FTSE Bursa Malaysia KLCI and is listed among its ten largest constituents in the FTSE Russell factsheet (data as at 30 November 2026).\u003C/p\u003E\n\u003Cp\u003ESource: FTSE Russell, FTSE Bursa Malaysia KLCI factsheet (data as at 30 November 2026). This review covered the company name and its index membership as stated in the source; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-12-04T07:29:00+00:00",
+  "updatedAt": "2026-12-04T07:29:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "gamuda",
+      "targetType": "content",
+      "targetId": "gamuda"
+    },
+    {
+      "type": "cites",
+      "target": "\u5BCC\u65F6\u7F57\u7D20\u300A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\u6982\u51B5\u8868\u300B\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09",
+      "targetType": "source",
+      "targetId": "ftse-bursa-malaysia-klci-factsheet-2026-11"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/companies/gamuda/"
+}

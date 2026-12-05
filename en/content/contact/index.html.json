@@ -1,0 +1,39 @@
+{
+  "id": "contact",
+  "slug": "contact",
+  "canonicalUrlKey": "contact",
+  "route": "/en/contact/",
+  "title": "Contact Us",
+  "summary": "Email us about listings, corrections or partnerships.",
+  "body": "\u003Ch2\u003EEmail\u003C/h2\u003E\n\u003Cp\u003EEmail contact@silushangxun.com. Include the topic, page link and company name.\u003C/p\u003E\n\u003Ch2\u003EWhat to contact us about\u003C/h2\u003E\n\u003Cul\u003E\n\u003Cli\u003ECompany listings and profile updates\u003C/li\u003E\n\u003Cli\u003EArticle corrections and sources\u003C/li\u003E\n\u003Cli\u003ECopyright or privacy issues\u003C/li\u003E\n\u003Cli\u003EContent partnerships\u003C/li\u003E\n\u003C/ul\u003E\n\u003Ch2\u003EOther channels\u003C/h2\u003E\n\u003Cp\u003EEmail is our only contact channel. We have no public phone, WhatsApp or WeChat.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "page",
+  "collection": "pages",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-21T08:16:00+00:00",
+  "updatedAt": "2026-11-24T02:26:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "contact",
+      "targetType": "content",
+      "targetId": "contact"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/contact/"
+}

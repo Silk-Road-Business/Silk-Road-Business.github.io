@@ -19,7 +19,7 @@
   "authorType": "Person",
   "organization": null,
   "publishedAt": "2026-07-26T00:00:00+08:00",
-  "updatedAt": "2026-09-09T11:16:00+00:00",
+  "updatedAt": "2026-11-24T03:40:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": "https://www.orientaldaily.com.my/news/nation/2026/07/26/835835",
@@ -30,7 +30,14 @@
   "credibilityScore": null,
   "qualityFlags": [],
   "entities": [],
-  "relations": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "anwar-opens-malaysia-colour-festival-with-700-international-tourists",
+      "targetType": "content",
+      "targetId": "anwar-opens-malaysia-colour-festival-with-700-international-tourists"
+    }
+  ],
   "media": [
     {
       "kind": "image",

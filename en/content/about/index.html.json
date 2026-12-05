@@ -1,0 +1,39 @@
+{
+  "id": "about",
+  "slug": "about",
+  "canonicalUrlKey": "about",
+  "route": "/en/about/",
+  "title": "About Silk Road Business",
+  "summary": "China\u2013Malaysia business news, company profiles and connections.",
+  "body": "\u003Ch2\u003EWhat we do\u003C/h2\u003E\n\u003Cp\u003EWe publish China\u2013Malaysia business news, company profiles and service information.\u003C/p\u003E\n\u003Cp\u003EWe are not a government body, chamber of commerce or adviser. Nothing here is investment, legal or business advice.\u003C/p\u003E\n\u003Ch2\u003EWhere content comes from\u003C/h2\u003E\n\u003Cp\u003EPublic sources, company submissions and our own checks. Company profiles show the verification date and source.\u003C/p\u003E\n\u003Ch2\u003EWhat we don\u0026#39;t do\u003C/h2\u003E\n\u003Cp\u003EWe never invent credentials, addresses, partners or awards. Unverified claims are not stated as fact.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "page",
+  "collection": "pages",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-21T08:16:00+00:00",
+  "updatedAt": "2026-11-24T02:27:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "about",
+      "targetType": "content",
+      "targetId": "about"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/about/"
+}

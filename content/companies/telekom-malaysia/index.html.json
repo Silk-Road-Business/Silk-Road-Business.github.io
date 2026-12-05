@@ -1,0 +1,45 @@
+{
+  "id": "telekom-malaysia",
+  "slug": "telekom-malaysia",
+  "canonicalUrlKey": "telekom-malaysia",
+  "route": "/companies/telekom-malaysia/",
+  "title": "Telekom Malaysia",
+  "summary": "Telekom Malaysia\u4E3A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\uFF08FBM KLCI\uFF09\u6210\u5206\u80A1\uFF0C\u5217\u4E8E\u5BCC\u65F6\u7F57\u7D20\u8BE5\u6307\u6570\u6982\u51B5\u8868\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09\u7684\u524D\u5341\u5927\u6210\u5206\u80A1\u3002",
+  "body": "\u003Cp\u003ETelekom Malaysia\u4E3A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\uFF08FBM KLCI\uFF09\u6210\u5206\u80A1\uFF0C\u5217\u4E8E\u5BCC\u65F6\u7F57\u7D20\u8BE5\u6307\u6570\u6982\u51B5\u8868\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09\u7684\u524D\u5341\u5927\u6210\u5206\u80A1\u3002\u003C/p\u003E\n\u003Cp\u003E\u8D44\u6599\u4F9D\u636E\uFF1A\u5BCC\u65F6\u7F57\u7D20\u300A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\u6982\u51B5\u8868\u300B\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09\u3002\u672C\u8F6E\u6838\u5BF9\u8303\u56F4\u4E3A\u8BE5\u8D44\u6599\u4E2D\u7684\u4F01\u4E1A\u540D\u79F0\u53CA\u6307\u6570\u6210\u5206\u80A1\u8EAB\u4EFD\uFF0C\u672A\u6838\u9A8C\u4F01\u4E1A\u767B\u8BB0\u3001\u7ECF\u8425\u72B6\u6001\u6216\u4FE1\u7528\u72B6\u51B5\u3002\u003C/p\u003E\n",
+  "language": "zh-CN",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-12-04T07:29:00+00:00",
+  "updatedAt": "2026-12-04T07:29:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "telekom-malaysia",
+      "targetType": "content",
+      "targetId": "telekom-malaysia"
+    },
+    {
+      "type": "cites",
+      "target": "\u5BCC\u65F6\u7F57\u7D20\u300A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\u6982\u51B5\u8868\u300B\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09",
+      "targetType": "source",
+      "targetId": "ftse-bursa-malaysia-klci-factsheet-2026-11"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/companies/telekom-malaysia/"
+}

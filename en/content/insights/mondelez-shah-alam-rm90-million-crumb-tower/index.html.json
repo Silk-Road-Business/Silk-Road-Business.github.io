@@ -1,0 +1,64 @@
+{
+  "id": "mondelez-shah-alam-rm90-million-crumb-tower",
+  "slug": "mondelez-shah-alam-rm90-million-crumb-tower",
+  "canonicalUrlKey": "mondelez-shah-alam-rm90-million-crumb-tower",
+  "route": "/en/insights/mondelez-shah-alam-rm90-million-crumb-tower/",
+  "title": "Mondelez opens RM90 million crumb tower at Shah Alam plant",
+  "summary": "Mondelez opens a RM90 million chocolate-ingredient facility at its Cadbury plant, per MIDA.",
+  "body": "\u003Cp\u003EAccording to a press release from the Malaysian Investment Development Authority (MIDA) dated 11 September 2026, Mondelez International has opened the Crumb Tower, a RM90 million facility at its Cadbury plant in Shah Alam that produces the crumb ingredient used in chocolate manufacturing.\u003C/p\u003E\n\u003Cp\u003EThe ingredient was previously imported from markets such as South Africa and Australia. The new facility introduces an automated production system and trains Malaysian engineers and operators; local suppliers involved in the project also gain opportunities to support Mondelez\u0026#39;s other plants.\u003C/p\u003E\n\u003Cfigure\u003E\u003Cimg src=\u0022/en/assets/uploads/f9980603a10d121caf9960ae76103825cb85d6e30c2118d2a844b6d7e48fe369.jpg\u0022 alt=\u0022Photo of the facility launch. Image source: MIDA press release.\u0022 /\u003E\u003Cfigcaption\u003EPhoto of the facility launch. Image source: MIDA press release.\u003C/figcaption\u003E\u003C/figure\u003E\n\u003Cp\u003EThis is a short English-language summary of a public press release. The photo was supplied with the MIDA release; the project description and outlook are relayed from that release.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "post",
+  "collection": "posts",
+  "tags": [
+    "Malaysia",
+    "Manufacturing",
+    "Supply Chain"
+  ],
+  "sections": [],
+  "author": "Silk Road Business Editorial Team",
+  "authorType": "Organization",
+  "organization": null,
+  "publishedAt": "2026-09-11T00:00:00+08:00",
+  "updatedAt": "2026-11-24T02:27:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": "https://www.mida.gov.my/media-release/mondelez-international-unveils-myr-90-million-investment-in-crumb-tower-deepening-commitment-to-selangor-and-malaysia/",
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "mondelez-shah-alam-rm90-million-crumb-tower",
+      "targetType": "content",
+      "targetId": "mondelez-shah-alam-rm90-million-crumb-tower"
+    },
+    {
+      "type": "authored-by",
+      "target": "Silk Road Business Editorial Team",
+      "targetType": "author",
+      "targetId": "silushangxun-editorial-team"
+    },
+    {
+      "type": "primary-source",
+      "target": "MIDA\uFF1A\u4EBF\u6ECB\u838E\u963F\u5357 Crumb Tower \u542F\u7528",
+      "targetType": "source",
+      "targetId": "mida-mondelez-crumb-tower-20260911"
+    }
+  ],
+  "media": [
+    {
+      "kind": "image",
+      "url": "/en/assets/uploads/f9980603a10d121caf9960ae76103825cb85d6e30c2118d2a844b6d7e48fe369.jpg",
+      "alt": "Photo of the Mondelez Shah Alam facility launch, supplied with the MIDA press release",
+      "caption": null,
+      "description": null,
+      "license": null
+    }
+  ],
+  "canonical": "https://silushangxun.com/en/insights/mondelez-shah-alam-rm90-million-crumb-tower/"
+}

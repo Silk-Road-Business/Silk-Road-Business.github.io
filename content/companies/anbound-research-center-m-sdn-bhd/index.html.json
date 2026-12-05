@@ -15,7 +15,7 @@
   "authorType": null,
   "organization": null,
   "publishedAt": "2026-07-26T15:34:00+00:00",
-  "updatedAt": "2026-09-12T14:01:00+00:00",
+  "updatedAt": "2026-11-26T05:01:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -27,6 +27,12 @@
   "qualityFlags": [],
   "entities": [],
   "relations": [
+    {
+      "type": "translation-of",
+      "target": "anbound-research-center-m-sdn-bhd",
+      "targetType": "content",
+      "targetId": "anbound-research-center-m-sdn-bhd"
+    },
     {
       "type": "cites",
       "target": "2026\u5E748\u670819\u65E5\u8054\u7CFB\u4F1A\u5458\u901A\u8BAF\u5F55",

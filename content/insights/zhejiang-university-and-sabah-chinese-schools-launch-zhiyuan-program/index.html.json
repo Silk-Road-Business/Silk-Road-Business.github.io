@@ -20,7 +20,7 @@
   "authorType": "Organization",
   "organization": null,
   "publishedAt": "2026-07-17T00:00:00+08:00",
-  "updatedAt": "2026-09-09T11:17:00+00:00",
+  "updatedAt": "2026-11-24T03:40:00+00:00",
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": "https://mp.weixin.qq.com/s/R-2CE_PxLcYEhZchDUjNKg",
@@ -31,7 +31,14 @@
   "credibilityScore": null,
   "qualityFlags": [],
   "entities": [],
-  "relations": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "zhejiang-university-and-sabah-chinese-schools-launch-zhiyuan-program",
+      "targetType": "content",
+      "targetId": "zhejiang-university-and-sabah-chinese-schools-launch-zhiyuan-program"
+    }
+  ],
   "media": [
     {
       "kind": "image",

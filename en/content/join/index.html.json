@@ -1,0 +1,39 @@
+{
+  "id": "join",
+  "slug": "join",
+  "canonicalUrlKey": "join",
+  "route": "/en/join/",
+  "title": "List your company",
+  "summary": "Apply for a company profile that names its sources. After approval, you choose which details we may publish and whether you\u2019d like introductions to potential partners.",
+  "body": "\u003Cp\u003EWe review your application first. If we approve it, we\u2019ll contact your company to confirm which details we may publish and whether you\u2019d like introductions to potential partners.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "page",
+  "collection": "pages",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-21T13:36:00+00:00",
+  "updatedAt": "2026-12-05T09:59:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "join",
+      "targetType": "content",
+      "targetId": "join"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/join/"
+}

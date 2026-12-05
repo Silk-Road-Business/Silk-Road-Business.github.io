@@ -1,0 +1,45 @@
+{
+  "id": "cicet-m-corporation-sdn-bhd",
+  "slug": "cicet-m-corporation-sdn-bhd",
+  "canonicalUrlKey": "cicet-m-corporation-sdn-bhd",
+  "route": "/companies/cicet-m-corporation-sdn-bhd/",
+  "title": "\u91CD\u5E86\u56FD\u9645\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u516C\u53F8",
+  "summary": "\u91CD\u5E86\u56FD\u9645\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u516C\u53F8\uFF08CICET (M) Corporation Sdn Bhd\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E7411\u6708\u53D1\u5E03\u7684\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\u4E2D\uFF0C\u804C\u52A1\u4E3A\u526F\u4F1A\u957F\u5355\u4F4D\u3002\u901A\u8BAF\u5F55\u5217\u793A\u884C\u4E1A\u4E3A\u5EFA\u7B51\u3002",
+  "body": "\u003Cp\u003E\u91CD\u5E86\u56FD\u9645\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u516C\u53F8\uFF08CICET (M) Corporation Sdn Bhd\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E7411\u6708\u53D1\u5E03\u7684\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\u4E2D\uFF0C\u804C\u52A1\u4E3A\u526F\u4F1A\u957F\u5355\u4F4D\u3002\u901A\u8BAF\u5F55\u5217\u793A\u884C\u4E1A\u4E3A\u5EFA\u7B51\u3002\u003C/p\u003E\n\u003Cp\u003E\u8D44\u6599\u4F9D\u636E\uFF1A\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u300A\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\u300B\uFF082026\u5E7411\u6708\u53D1\u5E03\uFF09\u3002\u672C\u8F6E\u6838\u5BF9\u8303\u56F4\u4E3A\u516C\u5F00\u901A\u8BAF\u5F55\u4E2D\u7684\u4F01\u4E1A\u540D\u79F0\u3001\u804C\u52A1\u53CA\u5217\u793A\u884C\u4E1A\uFF0C\u672A\u6838\u9A8C\u4F01\u4E1A\u767B\u8BB0\u3001\u7ECF\u8425\u72B6\u6001\u6216\u4FE1\u7528\u72B6\u51B5\u3002\u003C/p\u003E\n",
+  "language": "zh-CN",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-25T15:51:00+00:00",
+  "updatedAt": "2026-11-26T05:56:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "cicet-m-corporation-sdn-bhd",
+      "targetType": "content",
+      "targetId": "cicet-m-corporation-sdn-bhd"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\uFF082026\u5E7411\u6708\u53D1\u5E03\uFF09",
+      "targetType": "source",
+      "targetId": "ceccm-committee-2026-11"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/companies/cicet-m-corporation-sdn-bhd/"
+}

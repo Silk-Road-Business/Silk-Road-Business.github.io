@@ -1,0 +1,45 @@
+{
+  "id": "huizhou-intelligent-malaysia-sdn-bhd",
+  "slug": "huizhou-intelligent-malaysia-sdn-bhd",
+  "canonicalUrlKey": "huizhou-intelligent-malaysia-sdn-bhd",
+  "route": "/companies/huizhou-intelligent-malaysia-sdn-bhd/",
+  "title": "\u6C47\u6D32\u667A\u80FD\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u6709\u9650\u516C\u53F8",
+  "summary": "\u6C47\u6D32\u667A\u80FD\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u6709\u9650\u516C\u53F8\uFF08Huizhou Intelligent (Malaysia) Sdn.Bhd.\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E749\u670822\u65E5\u7248\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u4E2D\u3002\u901A\u8BAF\u5F55\u5217\u793A\u884C\u4E1A\u4E3A\u5236\u9020\u4E1A\u3001\u4FE1\u606F\u6280\u672F\u901A\u8BAF\u3002",
+  "body": "\u003Cp\u003E\u6C47\u6D32\u667A\u80FD\uFF08\u9A6C\u6765\u897F\u4E9A\uFF09\u6709\u9650\u516C\u53F8\uFF08Huizhou Intelligent (Malaysia) Sdn.Bhd.\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E749\u670822\u65E5\u7248\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u4E2D\u3002\u901A\u8BAF\u5F55\u5217\u793A\u884C\u4E1A\u4E3A\u5236\u9020\u4E1A\u3001\u4FE1\u606F\u6280\u672F\u901A\u8BAF\u3002\u003C/p\u003E\n\u003Cp\u003E\u8D44\u6599\u4F9D\u636E\uFF1A\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u300A\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u300B\uFF082026\u5E749\u670822\u65E5\u7248\uFF09\u3002\u672C\u8F6E\u6838\u5BF9\u8303\u56F4\u4E3A\u516C\u5F00\u901A\u8BAF\u5F55\u4E2D\u7684\u4F01\u4E1A\u540D\u79F0\u53CA\u5217\u793A\u884C\u4E1A\uFF0C\u672A\u6838\u9A8C\u4F01\u4E1A\u767B\u8BB0\u3001\u7ECF\u8425\u72B6\u6001\u6216\u4FE1\u7528\u72B6\u51B5\u3002\u003C/p\u003E\n",
+  "language": "zh-CN",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-25T16:17:00+00:00",
+  "updatedAt": "2026-11-26T06:15:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "huizhou-intelligent-malaysia-sdn-bhd",
+      "targetType": "content",
+      "targetId": "huizhou-intelligent-malaysia-sdn-bhd"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\uFF082026\u5E749\u670822\u65E5\uFF09",
+      "targetType": "source",
+      "targetId": "ceccm-ordinary-2026-09"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/companies/huizhou-intelligent-malaysia-sdn-bhd/"
+}

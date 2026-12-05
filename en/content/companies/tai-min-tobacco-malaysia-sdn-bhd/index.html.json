@@ -1,0 +1,45 @@
+{
+  "id": "tai-min-tobacco-malaysia-sdn-bhd",
+  "slug": "tai-min-tobacco-malaysia-sdn-bhd",
+  "canonicalUrlKey": "tai-min-tobacco-malaysia-sdn-bhd",
+  "route": "/en/companies/tai-min-tobacco-malaysia-sdn-bhd/",
+  "title": "Tai Min Tobacco (Malaysia) Sdn. Bhd.",
+  "summary": "Tai Min Tobacco (Malaysia) Sdn. Bhd. is listed as an affiliate member in the China Enterprises Chamber of Commerce in Malaysia affiliate member directory for 2026. The directory lists its industry as trade.",
+  "body": "\u003Cp\u003ETai Min Tobacco (Malaysia) Sdn. Bhd. is listed as an affiliate member in the China Enterprises Chamber of Commerce in Malaysia affiliate member directory for 2026. The directory lists its industry as trade.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, affiliate member directory (uploaded September 2026). This review covered the company name and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "language": "en",
+  "type": "company",
+  "collection": "companies",
+  "tags": [],
+  "sections": [],
+  "author": null,
+  "authorType": null,
+  "organization": null,
+  "publishedAt": "2026-11-26T04:26:00+00:00",
+  "updatedAt": "2026-11-26T06:19:00+00:00",
+  "expiresAt": null,
+  "reviewedAt": null,
+  "originalSource": null,
+  "citations": [],
+  "references": [],
+  "syncStatus": null,
+  "reviewStatus": "published",
+  "credibilityScore": null,
+  "qualityFlags": [],
+  "entities": [],
+  "relations": [
+    {
+      "type": "translation-of",
+      "target": "tai-min-tobacco-malaysia-sdn-bhd",
+      "targetType": "content",
+      "targetId": "tai-min-tobacco-malaysia-sdn-bhd"
+    },
+    {
+      "type": "cites",
+      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u8054\u7CFB\u4F1A\u5458\u901A\u8BAF\u5F55\uFF082026\u5E749\u6708\u4E0A\u4F20\uFF09",
+      "targetType": "source",
+      "targetId": "ceccm-affiliate-2026-09"
+    }
+  ],
+  "media": [],
+  "canonical": "https://silushangxun.com/en/companies/tai-min-tobacco-malaysia-sdn-bhd/"
+}
