@@ -1,7 +1,7 @@
 {
   "schema": "https://bukit.dev/schemas/agent-manifest.v1.json",
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T14:31:00+00:00",
+  "generatedAt": "2026-12-05T15:17:00+00:00",
   "documents": [
     {
       "id": "about",
@@ -16801,7 +16801,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:09:00+00:00",
-      "updatedAt": "2026-11-26T05:01:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "angel-water-system-technology-sdn-bhd",
@@ -17729,7 +17729,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:10:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "bumico-management-sdn-bhd",
@@ -18657,7 +18657,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:09:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "china-huaxin-malaysia-sdn-bhd",
@@ -21697,7 +21697,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:10:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "geely-international-holdings-malaysia-sdn-bhd",
@@ -21953,7 +21953,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:10:00+00:00",
-      "updatedAt": "2026-11-26T05:01:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "giant-leap-construction-sdn-bhd",
@@ -22401,7 +22401,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:09:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "guanglei-steel-structure-engineering-m-sdn-bhd",
@@ -27361,7 +27361,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:10:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:17:00+00:00"
     },
     {
       "id": "rhf-stone-sdn-bhd",
@@ -27457,7 +27457,7 @@
         }
       ],
       "publishedAt": "2026-11-25T15:10:00+00:00",
-      "updatedAt": "2026-11-25T15:19:00+00:00"
+      "updatedAt": "2026-12-05T15:17:00+00:00"
     },
     {
       "id": "rime-power-electrical-engineering-m-sdn-bhd",
@@ -32891,7 +32891,7 @@
         }
       ],
       "publishedAt": "2026-07-24T00:00:00+08:00",
-      "updatedAt": "2026-12-04T08:05:00+00:00"
+      "updatedAt": "2026-12-05T15:16:00+00:00"
     },
     {
       "id": "anwar-opens-malaysia-colour-festival-with-700-international-tourists",

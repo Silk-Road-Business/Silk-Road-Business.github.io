@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/gd-builders-sdn-bhd/
 - Published: 2026-11-25T23:10:00+08:00
-- Updated: 2026-11-25T23:19:00+08:00
+- Updated: 2026-12-05T23:16:00+08:00
 
 GD BUILDERS SDN BHD is listed in the member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.
 

@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ambassador-ouyang-yujing-attends-china-malaysia-tourism-dialogue/
 - Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-04T16:05:00+08:00
+- Updated: 2026-12-05T23:16:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/F3ZnVcb479dYGUlo1RJXmg
 
