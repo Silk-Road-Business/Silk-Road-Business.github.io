@@ -876,6 +876,49 @@ html[lang="en"] .hero::after {
   color: var(--muted-text);
 }
 
+.business-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.business-service {
+  display: flex;
+  flex-direction: column;
+}
+
+.business-service ul {
+  margin: 0 0 16px;
+  padding-inline-start: 1.3em;
+}
+
+.business-service li + li {
+  margin-top: 10px;
+}
+
+.business-service__contacts {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-gray);
+}
+
+.business-service__contacts h3 {
+  font-size: 1rem;
+}
+
+.business-service__contacts dl {
+  margin: 0;
+}
+
+.business-service__contacts dd {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 760px) {
+  .business-services { grid-template-columns: minmax(0, 1fr); }
+}
+
 .form-card {
   padding: 28px;
   border-radius: 24px;
