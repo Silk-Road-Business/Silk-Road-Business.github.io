@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/copyright/
 - Published: 2026-07-26T02:11:00+08:00
-- Updated: 2026-11-21T16:04:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 说明丝路商讯对公开资料、原创整理、引用、转载和侵权通知的处理原则。
 
@@ -22,4 +22,4 @@
 
 #### 版权异议
 
-如认为页面侵犯版权或隐私，请邮件联系 contact@silushangxun.com，并提供页面 URL、权利说明和可核验证据。平台核验后会修订、移除或补充说明。
+如认为页面侵犯版权或隐私，请邮件联系 silushangxun@gmail.com，并提供页面 URL、权利说明和可核验证据。平台核验后会修订、移除或补充说明。

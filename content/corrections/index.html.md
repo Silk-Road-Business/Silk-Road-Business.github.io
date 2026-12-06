@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/corrections/
 - Published: 2026-07-26T02:11:00+08:00
-- Updated: 2026-11-21T16:04:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 说明读者、企业和来源方如何提交更正请求，以及平台如何处理更新记录。
 
@@ -14,7 +14,7 @@
 
 #### 如何提交更正
 
-如发现页面事实错误、来源失效、企业资料过期或表述可能造成误解，请发送邮件至 contact@silushangxun.com，并提供页面 URL、需要更正的内容、依据材料和联系方式。
+如发现页面事实错误、来源失效、企业资料过期或表述可能造成误解，请发送邮件至 silushangxun@gmail.com，并提供页面 URL、需要更正的内容、依据材料和联系方式。
 
 #### 处理方式
 

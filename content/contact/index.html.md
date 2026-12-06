@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/contact/
 - Published: 2026-07-12T16:20:00+08:00
-- Updated: 2026-11-21T16:05:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 通过邮箱联系丝路商讯，提交企业入驻、内容更正、来源补充、版权异议或合作信息。
 
@@ -14,7 +14,7 @@
 
 #### 联系邮箱
 
-当前公开联系渠道为 contact@silushangxun.com。请在邮件中说明事项类型、相关页面 URL、企业或机构名称，以及可核验的补充材料。
+当前公开联系渠道为 silushangxun@gmail.com。请在邮件中说明事项类型、相关页面 URL、企业或机构名称，以及可核验的补充材料。
 
 #### 适用事项
 

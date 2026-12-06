@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/corrections/
 - Published: 2026-12-05T22:31:00+08:00
-- Updated: 2026-12-05T22:31:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 How readers, companies and sources can request a correction, and how we update our records.
 
@@ -14,7 +14,7 @@ How readers, companies and sources can request a correction, and how we update o
 
 #### Request a correction
 
-If a page contains a factual error, a broken source link, outdated company details or misleading wording, email contact@silushangxun.com. Include the page URL, the passage or detail that needs correcting, supporting evidence and your contact information.
+If a page contains a factual error, a broken source link, outdated company details or misleading wording, email silushangxun@gmail.com. Include the page URL, the passage or detail that needs correcting, supporting evidence and your contact information.
 
 #### How we handle requests
 

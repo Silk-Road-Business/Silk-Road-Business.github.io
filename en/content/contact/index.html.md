@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/contact/
 - Published: 2026-11-21T16:16:00+08:00
-- Updated: 2026-11-24T10:26:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 Email us about listings, corrections or partnerships.
 
@@ -14,7 +14,7 @@ Email us about listings, corrections or partnerships.
 
 #### Email
 
-Email contact@silushangxun.com. Include the topic, page link and company name.
+Email silushangxun@gmail.com. Include the topic, page link and company name.
 
 #### What to contact us about
 

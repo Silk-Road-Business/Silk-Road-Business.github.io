@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/copyright/
 - Published: 2026-12-05T22:31:00+08:00
-- Updated: 2026-12-05T22:31:00+08:00
+- Updated: 2026-12-07T00:35:00+08:00
 
 How we credit sources, handle republication of our work and respond to copyright concerns.
 
@@ -22,4 +22,4 @@ If you republish a Silk Road Business compilation, retain the page title, the or
 
 #### Copyright or privacy concerns
 
-If you believe a page infringes your copyright or privacy, email contact@silushangxun.com with the page URL, an explanation of the rights involved and verifiable evidence. After checking the evidence, we will amend or remove the material, or add a clarification.
+If you believe a page infringes your copyright or privacy, email silushangxun@gmail.com with the page URL, an explanation of the rights involved and verifiable evidence. After checking the evidence, we will amend or remove the material, or add a clarification.
