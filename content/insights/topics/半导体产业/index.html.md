@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/半导体产业/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“半导体产业”下的内容，共 1 项。
+浏览主题“半导体产业”下的内容，共 1 项。
 
 ## Body
 

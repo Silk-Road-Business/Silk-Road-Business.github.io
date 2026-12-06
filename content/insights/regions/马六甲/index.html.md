@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/马六甲/
 - Published: 2026-07-26T00:00:00+08:00
 
-浏览“马六甲”下的内容，共 2 项。
+浏览地区“马六甲”下的内容，共 2 项。
 
 ## Body
 

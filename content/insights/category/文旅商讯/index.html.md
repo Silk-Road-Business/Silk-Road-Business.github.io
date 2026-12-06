@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/category/文旅商讯/
 - Published: 2026-07-26T00:00:00+08:00
 
-浏览“文旅商讯”下的内容，共 14 项。
+浏览商务资讯“文旅商讯”下的内容，共 14 项。
 
 ## Body
 

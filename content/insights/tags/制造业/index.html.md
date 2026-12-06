@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/制造业/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“制造业”下的内容，共 3 项。
+浏览标签“制造业”下的内容，共 3 项。
 
 ## Body
 

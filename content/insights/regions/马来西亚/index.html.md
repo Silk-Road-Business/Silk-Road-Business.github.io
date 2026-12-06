@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/马来西亚/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“马来西亚”下的内容，共 26 项。
+浏览地区“马来西亚”下的内容，共 26 项。
 
 ## Body
 

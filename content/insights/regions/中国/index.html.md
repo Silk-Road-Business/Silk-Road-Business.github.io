@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/中国/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“中国”下的内容，共 6 项。
+浏览地区“中国”下的内容，共 6 项。
 
 ## Body
 

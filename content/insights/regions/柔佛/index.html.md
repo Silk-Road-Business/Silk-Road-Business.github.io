@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/柔佛/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“柔佛”下的内容，共 1 项。
+浏览地区“柔佛”下的内容，共 1 项。
 
 ## Body
 

@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/可再生能源/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“可再生能源”下的内容，共 1 项。
+浏览主题“可再生能源”下的内容，共 1 项。
 
 ## Body
 

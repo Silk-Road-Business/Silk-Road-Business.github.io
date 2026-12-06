@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/旅游/
 - Published: 2026-07-26T00:00:00+08:00
 
-浏览“旅游”下的内容，共 10 项。
+浏览标签“旅游”下的内容，共 10 项。
 
 ## Body
 

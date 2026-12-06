@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/category/市场观察/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“市场观察”下的内容，共 14 项。
+浏览商务资讯“市场观察”下的内容，共 14 项。
 
 ## Body
 

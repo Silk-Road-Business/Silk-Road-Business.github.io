@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/投资/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“投资”下的内容，共 6 项。
+浏览标签“投资”下的内容，共 6 项。
 
 ## Body
 

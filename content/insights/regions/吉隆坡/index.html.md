@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/吉隆坡/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“吉隆坡”下的内容，共 9 项。
+浏览地区“吉隆坡”下的内容，共 9 项。
 
 ## Body
 

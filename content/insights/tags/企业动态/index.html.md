@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/企业动态/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“企业动态”下的内容，共 6 项。
+浏览标签“企业动态”下的内容，共 6 项。
 
 ## Body
 

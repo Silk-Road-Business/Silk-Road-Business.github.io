@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/旅游/page/2/
 - Published: 2026-07-17T00:00:00+08:00
 
-浏览“旅游”下的内容，第 2 页，显示第 10 项，共 10 项。
+浏览标签“旅游”下的内容，第 2 页，显示第 10 项，共 10 项。
 
 ## Body
 

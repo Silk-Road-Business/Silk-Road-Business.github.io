@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/马来西亚/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“马来西亚”下的内容，共 27 项。
+浏览标签“马来西亚”下的内容，共 27 项。
 
 ## Body
 

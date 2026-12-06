@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/category/政策动态/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“政策动态”下的内容，共 2 项。
+浏览商务资讯“政策动态”下的内容，共 2 项。
 
 ## Body
 

@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/食品制造/
 - Published: 2026-09-11T00:00:00+08:00
 
-浏览“食品制造”下的内容，共 2 项。
+浏览主题“食品制造”下的内容，共 2 项。
 
 ## Body
 

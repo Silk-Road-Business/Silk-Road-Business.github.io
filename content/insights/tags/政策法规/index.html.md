@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/政策法规/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“政策法规”下的内容，共 1 项。
+浏览标签“政策法规”下的内容，共 1 项。
 
 ## Body
 

@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/教育合作/
 - Published: 2026-07-17T00:00:00+08:00
 
-浏览“教育合作”下的内容，共 1 项。
+浏览主题“教育合作”下的内容，共 1 项。
 
 ## Body
 

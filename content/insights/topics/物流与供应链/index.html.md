@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/物流与供应链/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“物流与供应链”下的内容，共 2 项。
+浏览主题“物流与供应链”下的内容，共 2 项。
 
 ## Body
 

@@ -1023,77 +1023,77 @@
 - [Business news topics](https://silushangxun.com/en/insights/topics/): Browse business news by topic.
 - [Topic: Road and Traffic Technology](https://silushangxun.com/en/insights/topics/road-and-traffic-technology/): Browse 1 content items in Road and Traffic Technology.
 - [Topic: Trade Shows](https://silushangxun.com/en/insights/topics/trade-shows/): Browse 1 content items in Trade Shows.
-- [商务资讯：市场观察](https://silushangxun.com/insights/category/市场观察/): 浏览“市场观察”下的内容，共 14 项。
+- [商务资讯：市场观察](https://silushangxun.com/insights/category/市场观察/): 浏览商务资讯“市场观察”下的内容，共 14 项。
 - [商务资讯地区](https://silushangxun.com/insights/regions/): 按地区浏览商务资讯。
-- [地区：中国](https://silushangxun.com/insights/regions/中国/): 浏览“中国”下的内容，共 6 项。
-- [地区：吉隆坡](https://silushangxun.com/insights/regions/吉隆坡/): 浏览“吉隆坡”下的内容，共 9 项。
-- [地区：杭州](https://silushangxun.com/insights/regions/杭州/): 浏览“杭州”下的内容，共 1 项。
-- [地区：槟城](https://silushangxun.com/insights/regions/槟城/): 浏览“槟城”下的内容，共 1 项。
-- [地区：马来西亚](https://silushangxun.com/insights/regions/马来西亚/): 浏览“马来西亚”下的内容，共 26 项。
+- [地区：中国](https://silushangxun.com/insights/regions/中国/): 浏览地区“中国”下的内容，共 6 项。
+- [地区：吉隆坡](https://silushangxun.com/insights/regions/吉隆坡/): 浏览地区“吉隆坡”下的内容，共 9 项。
+- [地区：杭州](https://silushangxun.com/insights/regions/杭州/): 浏览地区“杭州”下的内容，共 1 项。
+- [地区：槟城](https://silushangxun.com/insights/regions/槟城/): 浏览地区“槟城”下的内容，共 1 项。
+- [地区：马来西亚](https://silushangxun.com/insights/regions/马来西亚/): 浏览地区“马来西亚”下的内容，共 26 项。
 - [资讯标签](https://silushangxun.com/insights/tags/): 按标签浏览商务资讯。
-- [标签：中国](https://silushangxun.com/insights/tags/中国/): 浏览“中国”下的内容，共 11 项。
-- [标签：中马经贸](https://silushangxun.com/insights/tags/中马经贸/): 浏览“中马经贸”下的内容，共 3 项。
-- [标签：企业动态](https://silushangxun.com/insights/tags/企业动态/): 浏览“企业动态”下的内容，共 6 项。
-- [标签：供应链](https://silushangxun.com/insights/tags/供应链/): 浏览“供应链”下的内容，共 5 项。
-- [标签：制造业](https://silushangxun.com/insights/tags/制造业/): 浏览“制造业”下的内容，共 3 项。
-- [标签：投资](https://silushangxun.com/insights/tags/投资/): 浏览“投资”下的内容，共 6 项。
-- [标签：数字经济](https://silushangxun.com/insights/tags/数字经济/): 浏览“数字经济”下的内容，共 5 项。
-- [标签：马来西亚](https://silushangxun.com/insights/tags/马来西亚/): 浏览“马来西亚”下的内容，共 27 项。
+- [标签：中国](https://silushangxun.com/insights/tags/中国/): 浏览标签“中国”下的内容，共 11 项。
+- [标签：中马经贸](https://silushangxun.com/insights/tags/中马经贸/): 浏览标签“中马经贸”下的内容，共 3 项。
+- [标签：企业动态](https://silushangxun.com/insights/tags/企业动态/): 浏览标签“企业动态”下的内容，共 6 项。
+- [标签：供应链](https://silushangxun.com/insights/tags/供应链/): 浏览标签“供应链”下的内容，共 5 项。
+- [标签：制造业](https://silushangxun.com/insights/tags/制造业/): 浏览标签“制造业”下的内容，共 3 项。
+- [标签：投资](https://silushangxun.com/insights/tags/投资/): 浏览标签“投资”下的内容，共 6 项。
+- [标签：数字经济](https://silushangxun.com/insights/tags/数字经济/): 浏览标签“数字经济”下的内容，共 5 项。
+- [标签：马来西亚](https://silushangxun.com/insights/tags/马来西亚/): 浏览标签“马来西亚”下的内容，共 27 项。
 - [商务资讯主题](https://silushangxun.com/insights/topics/): 按主题浏览商务资讯。
-- [主题：数字贸易](https://silushangxun.com/insights/topics/数字贸易/): 浏览“数字贸易”下的内容，共 1 项。
-- [主题：清真产业](https://silushangxun.com/insights/topics/清真产业/): 浏览“清真产业”下的内容，共 1 项。
-- [主题：精密制造](https://silushangxun.com/insights/topics/精密制造/): 浏览“精密制造”下的内容，共 1 项。
-- [主题：职业安全与健康](https://silushangxun.com/insights/topics/职业安全与健康/): 浏览“职业安全与健康”下的内容，共 1 项。
-- [主题：行业展会](https://silushangxun.com/insights/topics/行业展会/): 浏览“行业展会”下的内容，共 5 项。
-- [主题：道路与交通技术](https://silushangxun.com/insights/topics/道路与交通技术/): 浏览“道路与交通技术”下的内容，共 1 项。
+- [主题：数字贸易](https://silushangxun.com/insights/topics/数字贸易/): 浏览主题“数字贸易”下的内容，共 1 项。
+- [主题：清真产业](https://silushangxun.com/insights/topics/清真产业/): 浏览主题“清真产业”下的内容，共 1 项。
+- [主题：精密制造](https://silushangxun.com/insights/topics/精密制造/): 浏览主题“精密制造”下的内容，共 1 项。
+- [主题：职业安全与健康](https://silushangxun.com/insights/topics/职业安全与健康/): 浏览主题“职业安全与健康”下的内容，共 1 项。
+- [主题：行业展会](https://silushangxun.com/insights/topics/行业展会/): 浏览主题“行业展会”下的内容，共 5 项。
+- [主题：道路与交通技术](https://silushangxun.com/insights/topics/道路与交通技术/): 浏览主题“道路与交通技术”下的内容，共 1 项。
 - [Region: Shah Alam](https://silushangxun.com/en/insights/regions/shah-alam/): Browse 1 content items in Shah Alam.
 - [Tag: Manufacturing](https://silushangxun.com/en/insights/tags/manufacturing/): News tagged Manufacturing.
 - [Tag: Supply Chain](https://silushangxun.com/en/insights/tags/supply-chain/): News tagged Supply Chain.
 - [Topic: Food Manufacturing](https://silushangxun.com/en/insights/topics/food-manufacturing/): Browse 1 content items in Food Manufacturing.
-- [地区：莎阿南](https://silushangxun.com/insights/regions/莎阿南/): 浏览“莎阿南”下的内容，共 1 项。
-- [主题：食品制造](https://silushangxun.com/insights/topics/食品制造/): 浏览“食品制造”下的内容，共 2 项。
-- [商务资讯：文旅商讯](https://silushangxun.com/insights/category/文旅商讯/): 浏览“文旅商讯”下的内容，共 14 项。
-- [地区：马六甲](https://silushangxun.com/insights/regions/马六甲/): 浏览“马六甲”下的内容，共 2 项。
-- [标签：文化](https://silushangxun.com/insights/tags/文化/): 浏览“文化”下的内容，共 12 项。
-- [标签：旅游](https://silushangxun.com/insights/tags/旅游/): 浏览“旅游”下的内容，共 10 项。
-- [主题：文化旅游](https://silushangxun.com/insights/topics/文化旅游/): 浏览“文化旅游”下的内容，共 4 项。
-- [商务资讯：市场观察 - 第 2 页](https://silushangxun.com/insights/category/市场观察/page/2/): 浏览“市场观察”下的内容，第 2 页，显示第 10-14 项，共 14 项。
-- [商务资讯：政策动态](https://silushangxun.com/insights/category/政策动态/): 浏览“政策动态”下的内容，共 2 项。
-- [地区：吉兰丹](https://silushangxun.com/insights/regions/吉兰丹/): 浏览“吉兰丹”下的内容，共 1 项。
-- [地区：彭亨](https://silushangxun.com/insights/regions/彭亨/): 浏览“彭亨”下的内容，共 2 项。
-- [地区：悉尼](https://silushangxun.com/insights/regions/悉尼/): 浏览“悉尼”下的内容，共 1 项。
-- [地区：柔佛](https://silushangxun.com/insights/regions/柔佛/): 浏览“柔佛”下的内容，共 1 项。
-- [地区：沙巴](https://silushangxun.com/insights/regions/沙巴/): 浏览“沙巴”下的内容，共 2 项。
-- [地区：澳大利亚](https://silushangxun.com/insights/regions/澳大利亚/): 浏览“澳大利亚”下的内容，共 1 项。
-- [地区：登嘉楼](https://silushangxun.com/insights/regions/登嘉楼/): 浏览“登嘉楼”下的内容，共 1 项。
-- [地区：霹雳](https://silushangxun.com/insights/regions/霹雳/): 浏览“霹雳”下的内容，共 1 项。
-- [地区：马来西亚 - 第 2 页](https://silushangxun.com/insights/regions/马来西亚/page/2/): 浏览“马来西亚”下的内容，第 2 页，显示第 10-18 项，共 26 项。
-- [标签：政策法规](https://silushangxun.com/insights/tags/政策法规/): 浏览“政策法规”下的内容，共 1 项。
-- [标签：马来西亚 - 第 2 页](https://silushangxun.com/insights/tags/马来西亚/page/2/): 浏览“马来西亚”下的内容，第 2 页，显示第 10-18 项，共 27 项。
-- [主题：半导体产业](https://silushangxun.com/insights/topics/半导体产业/): 浏览“半导体产业”下的内容，共 1 项。
-- [主题：可再生能源](https://silushangxun.com/insights/topics/可再生能源/): 浏览“可再生能源”下的内容，共 1 项。
-- [主题：基础设施融资](https://silushangxun.com/insights/topics/基础设施融资/): 浏览“基础设施融资”下的内容，共 1 项。
-- [主题：数据中心](https://silushangxun.com/insights/topics/数据中心/): 浏览“数据中心”下的内容，共 2 项。
-- [主题：物流与供应链](https://silushangxun.com/insights/topics/物流与供应链/): 浏览“物流与供应链”下的内容，共 2 项。
-- [主题：轨道交通](https://silushangxun.com/insights/topics/轨道交通/): 浏览“轨道交通”下的内容，共 2 项。
-- [主题：饮食文化](https://silushangxun.com/insights/topics/饮食文化/): 浏览“饮食文化”下的内容，共 4 项。
-- [地区：东盟](https://silushangxun.com/insights/regions/东盟/): 浏览“东盟”下的内容，共 1 项。
-- [地区：兰卡威](https://silushangxun.com/insights/regions/兰卡威/): 浏览“兰卡威”下的内容，共 2 项。
-- [地区：砂拉越](https://silushangxun.com/insights/regions/砂拉越/): 浏览“砂拉越”下的内容，共 1 项。
-- [地区：重庆](https://silushangxun.com/insights/regions/重庆/): 浏览“重庆”下的内容，共 1 项。
-- [地区：马来西亚 - 第 3 页](https://silushangxun.com/insights/regions/马来西亚/page/3/): 浏览“马来西亚”下的内容，第 3 页，显示第 19-26 项，共 26 项。
-- [标签：东盟](https://silushangxun.com/insights/tags/东盟/): 浏览“东盟”下的内容，共 1 项。
-- [标签：教育](https://silushangxun.com/insights/tags/教育/): 浏览“教育”下的内容，共 3 项。
-- [主题：文化教育](https://silushangxun.com/insights/topics/文化教育/): 浏览“文化教育”下的内容，共 2 项。
-- [主题：旅游合作](https://silushangxun.com/insights/topics/旅游合作/): 浏览“旅游合作”下的内容，共 2 项。
-- [标签：马来西亚 - 第 3 页](https://silushangxun.com/insights/tags/马来西亚/page/3/): 浏览“马来西亚”下的内容，第 3 页，显示第 19-27 项，共 27 项。
-- [主题：社区健康](https://silushangxun.com/insights/topics/社区健康/): 浏览“社区健康”下的内容，共 1 项。
-- [主题：自然旅游](https://silushangxun.com/insights/topics/自然旅游/): 浏览“自然旅游”下的内容，共 1 项。
-- [商务资讯：文旅商讯 - 第 2 页](https://silushangxun.com/insights/category/文旅商讯/page/2/): 浏览“文旅商讯”下的内容，第 2 页，显示第 10-14 项，共 14 项。
-- [标签：中国 - 第 2 页](https://silushangxun.com/insights/tags/中国/page/2/): 浏览“中国”下的内容，第 2 页，显示第 10-11 项，共 11 项。
-- [标签：文化 - 第 2 页](https://silushangxun.com/insights/tags/文化/page/2/): 浏览“文化”下的内容，第 2 页，显示第 10-12 项，共 12 项。
-- [标签：旅游 - 第 2 页](https://silushangxun.com/insights/tags/旅游/page/2/): 浏览“旅游”下的内容，第 2 页，显示第 10 项，共 10 项。
-- [主题：教育合作](https://silushangxun.com/insights/topics/教育合作/): 浏览“教育合作”下的内容，共 1 项。
+- [地区：莎阿南](https://silushangxun.com/insights/regions/莎阿南/): 浏览地区“莎阿南”下的内容，共 1 项。
+- [主题：食品制造](https://silushangxun.com/insights/topics/食品制造/): 浏览主题“食品制造”下的内容，共 2 项。
+- [商务资讯：文旅商讯](https://silushangxun.com/insights/category/文旅商讯/): 浏览商务资讯“文旅商讯”下的内容，共 14 项。
+- [地区：马六甲](https://silushangxun.com/insights/regions/马六甲/): 浏览地区“马六甲”下的内容，共 2 项。
+- [标签：文化](https://silushangxun.com/insights/tags/文化/): 浏览标签“文化”下的内容，共 12 项。
+- [标签：旅游](https://silushangxun.com/insights/tags/旅游/): 浏览标签“旅游”下的内容，共 10 项。
+- [主题：文化旅游](https://silushangxun.com/insights/topics/文化旅游/): 浏览主题“文化旅游”下的内容，共 4 项。
+- [商务资讯：市场观察 - 第 2 页](https://silushangxun.com/insights/category/市场观察/page/2/): 浏览商务资讯“市场观察”下的内容，第 2 页，显示第 10-14 项，共 14 项。
+- [商务资讯：政策动态](https://silushangxun.com/insights/category/政策动态/): 浏览商务资讯“政策动态”下的内容，共 2 项。
+- [地区：吉兰丹](https://silushangxun.com/insights/regions/吉兰丹/): 浏览地区“吉兰丹”下的内容，共 1 项。
+- [地区：彭亨](https://silushangxun.com/insights/regions/彭亨/): 浏览地区“彭亨”下的内容，共 2 项。
+- [地区：悉尼](https://silushangxun.com/insights/regions/悉尼/): 浏览地区“悉尼”下的内容，共 1 项。
+- [地区：柔佛](https://silushangxun.com/insights/regions/柔佛/): 浏览地区“柔佛”下的内容，共 1 项。
+- [地区：沙巴](https://silushangxun.com/insights/regions/沙巴/): 浏览地区“沙巴”下的内容，共 2 项。
+- [地区：澳大利亚](https://silushangxun.com/insights/regions/澳大利亚/): 浏览地区“澳大利亚”下的内容，共 1 项。
+- [地区：登嘉楼](https://silushangxun.com/insights/regions/登嘉楼/): 浏览地区“登嘉楼”下的内容，共 1 项。
+- [地区：霹雳](https://silushangxun.com/insights/regions/霹雳/): 浏览地区“霹雳”下的内容，共 1 项。
+- [地区：马来西亚 - 第 2 页](https://silushangxun.com/insights/regions/马来西亚/page/2/): 浏览地区“马来西亚”下的内容，第 2 页，显示第 10-18 项，共 26 项。
+- [标签：政策法规](https://silushangxun.com/insights/tags/政策法规/): 浏览标签“政策法规”下的内容，共 1 项。
+- [标签：马来西亚 - 第 2 页](https://silushangxun.com/insights/tags/马来西亚/page/2/): 浏览标签“马来西亚”下的内容，第 2 页，显示第 10-18 项，共 27 项。
+- [主题：半导体产业](https://silushangxun.com/insights/topics/半导体产业/): 浏览主题“半导体产业”下的内容，共 1 项。
+- [主题：可再生能源](https://silushangxun.com/insights/topics/可再生能源/): 浏览主题“可再生能源”下的内容，共 1 项。
+- [主题：基础设施融资](https://silushangxun.com/insights/topics/基础设施融资/): 浏览主题“基础设施融资”下的内容，共 1 项。
+- [主题：数据中心](https://silushangxun.com/insights/topics/数据中心/): 浏览主题“数据中心”下的内容，共 2 项。
+- [主题：物流与供应链](https://silushangxun.com/insights/topics/物流与供应链/): 浏览主题“物流与供应链”下的内容，共 2 项。
+- [主题：轨道交通](https://silushangxun.com/insights/topics/轨道交通/): 浏览主题“轨道交通”下的内容，共 2 项。
+- [主题：饮食文化](https://silushangxun.com/insights/topics/饮食文化/): 浏览主题“饮食文化”下的内容，共 4 项。
+- [地区：东盟](https://silushangxun.com/insights/regions/东盟/): 浏览地区“东盟”下的内容，共 1 项。
+- [地区：兰卡威](https://silushangxun.com/insights/regions/兰卡威/): 浏览地区“兰卡威”下的内容，共 2 项。
+- [地区：砂拉越](https://silushangxun.com/insights/regions/砂拉越/): 浏览地区“砂拉越”下的内容，共 1 项。
+- [地区：重庆](https://silushangxun.com/insights/regions/重庆/): 浏览地区“重庆”下的内容，共 1 项。
+- [地区：马来西亚 - 第 3 页](https://silushangxun.com/insights/regions/马来西亚/page/3/): 浏览地区“马来西亚”下的内容，第 3 页，显示第 19-26 项，共 26 项。
+- [标签：东盟](https://silushangxun.com/insights/tags/东盟/): 浏览标签“东盟”下的内容，共 1 项。
+- [标签：教育](https://silushangxun.com/insights/tags/教育/): 浏览标签“教育”下的内容，共 3 项。
+- [主题：文化教育](https://silushangxun.com/insights/topics/文化教育/): 浏览主题“文化教育”下的内容，共 2 项。
+- [主题：旅游合作](https://silushangxun.com/insights/topics/旅游合作/): 浏览主题“旅游合作”下的内容，共 2 项。
+- [标签：马来西亚 - 第 3 页](https://silushangxun.com/insights/tags/马来西亚/page/3/): 浏览标签“马来西亚”下的内容，第 3 页，显示第 19-27 项，共 27 项。
+- [主题：社区健康](https://silushangxun.com/insights/topics/社区健康/): 浏览主题“社区健康”下的内容，共 1 项。
+- [主题：自然旅游](https://silushangxun.com/insights/topics/自然旅游/): 浏览主题“自然旅游”下的内容，共 1 项。
+- [商务资讯：文旅商讯 - 第 2 页](https://silushangxun.com/insights/category/文旅商讯/page/2/): 浏览商务资讯“文旅商讯”下的内容，第 2 页，显示第 10-14 项，共 14 项。
+- [标签：中国 - 第 2 页](https://silushangxun.com/insights/tags/中国/page/2/): 浏览标签“中国”下的内容，第 2 页，显示第 10-11 项，共 11 项。
+- [标签：文化 - 第 2 页](https://silushangxun.com/insights/tags/文化/page/2/): 浏览标签“文化”下的内容，第 2 页，显示第 10-12 项，共 12 项。
+- [标签：旅游 - 第 2 页](https://silushangxun.com/insights/tags/旅游/page/2/): 浏览标签“旅游”下的内容，第 2 页，显示第 10 项，共 10 项。
+- [主题：教育合作](https://silushangxun.com/insights/topics/教育合作/): 浏览主题“教育合作”下的内容，共 1 项。
 
 ## Pages
 

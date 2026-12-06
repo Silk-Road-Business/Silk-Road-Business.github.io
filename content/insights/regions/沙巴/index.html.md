@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/沙巴/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“沙巴”下的内容，共 2 项。
+浏览地区“沙巴”下的内容，共 2 项。
 
 ## Body
 

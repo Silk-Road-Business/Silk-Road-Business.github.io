@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/文化教育/
 - Published: 2026-07-24T00:00:00+08:00
 
-浏览“文化教育”下的内容，共 2 项。
+浏览主题“文化教育”下的内容，共 2 项。
 
 ## Body
 

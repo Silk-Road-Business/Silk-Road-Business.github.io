@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/文化/page/2/
 - Published: 2026-07-17T00:00:00+08:00
 
-浏览“文化”下的内容，第 2 页，显示第 10-12 项，共 12 项。
+浏览标签“文化”下的内容，第 2 页，显示第 10-12 项，共 12 项。
 
 ## Body
 

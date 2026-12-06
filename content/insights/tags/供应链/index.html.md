@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/tags/供应链/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“供应链”下的内容，共 5 项。
+浏览标签“供应链”下的内容，共 5 项。
 
 ## Body
 

@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/regions/砂拉越/
 - Published: 2026-07-24T00:00:00+08:00
 
-浏览“砂拉越”下的内容，共 1 项。
+浏览地区“砂拉越”下的内容，共 1 项。
 
 ## Body
 

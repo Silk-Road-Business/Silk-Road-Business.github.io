@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/category/市场观察/page/2/
 - Published: 2026-07-25T00:00:00+08:00
 
-浏览“市场观察”下的内容，第 2 页，显示第 10-14 项，共 14 项。
+浏览商务资讯“市场观察”下的内容，第 2 页，显示第 10-14 项，共 14 项。
 
 ## Body
 

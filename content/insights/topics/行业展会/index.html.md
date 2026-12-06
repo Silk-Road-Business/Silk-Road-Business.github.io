@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/行业展会/
 - Published: 2026-09-13T00:00:00+08:00
 
-浏览“行业展会”下的内容，共 5 项。
+浏览主题“行业展会”下的内容，共 5 项。
 
 ## Body
 

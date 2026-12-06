@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/insights/topics/文化旅游/
 - Published: 2026-07-26T00:00:00+08:00
 
-浏览“文化旅游”下的内容，共 4 项。
+浏览主题“文化旅游”下的内容，共 4 项。
 
 ## Body
 
