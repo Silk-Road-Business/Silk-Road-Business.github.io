@@ -19,4 +19,4 @@
 - [马来西亚COSH展览9月14日举行，涵盖防护用品与工作场所技术](</insights/cosh-kuala-lumpur-2026/>)
 - [亿滋莎阿南9000万令吉巧克力原料设施启用](</insights/mondelez-shah-alam-rm90-million-crumb-tower/>)
 - [AirTrunk柔佛项目筹94亿令吉贷款 AI数据中心陷举债竞赛](</insights/airtrunk-johor-data-center-9-billion-loan/>)
-- [全利资源在霹雳半港建设总投资高达13亿令吉的创意食品工业园](</insights/ql-resources-13-billion-innofood-park-perak/>)
+- [全利资源在霹雳半港建设总投资高达13亿令吉的创意食品工业园](</insights/ql-resources-innofood-park-perak/>)

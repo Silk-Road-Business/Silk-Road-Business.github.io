@@ -1,7 +1,7 @@
 {
   "schema": "https://bukit.dev/schemas/agent-manifest.v1.json",
   "schemaVersion": "1.1",
-  "generatedAt": "2026-12-05T15:41:00+00:00",
+  "generatedAt": "2026-12-05T16:13:00+00:00",
   "documents": [
     {
       "id": "about",
@@ -33595,34 +33595,34 @@
     {
       "id": "ql-resources-13-billion-innofood-park-perak",
       "canonicalId": "ql-resources-13-billion-innofood-park-perak",
-      "route": "/insights/ql-resources-13-billion-innofood-park-perak/",
+      "route": "/insights/ql-resources-innofood-park-perak/",
       "language": "zh-CN",
       "reviewStatus": "published",
       "entities": [],
       "representations": [
         {
           "kind": "html",
-          "url": "/insights/ql-resources-13-billion-innofood-park-perak/"
+          "url": "/insights/ql-resources-innofood-park-perak/"
         },
         {
           "kind": "semantic-html",
-          "url": "/insights/ql-resources-13-billion-innofood-park-perak/"
+          "url": "/insights/ql-resources-innofood-park-perak/"
         },
         {
           "kind": "json",
-          "url": "/content/insights/ql-resources-13-billion-innofood-park-perak/index.html.json"
+          "url": "/content/insights/ql-resources-innofood-park-perak/index.html.json"
         },
         {
           "kind": "markdown",
-          "url": "/content/insights/ql-resources-13-billion-innofood-park-perak/index.html.md"
+          "url": "/content/insights/ql-resources-innofood-park-perak/index.html.md"
         },
         {
           "kind": "jsonld",
-          "url": "https://silushangxun.com/insights/ql-resources-13-billion-innofood-park-perak/"
+          "url": "https://silushangxun.com/insights/ql-resources-innofood-park-perak/"
         }
       ],
       "publishedAt": "2026-07-25T00:00:00+08:00",
-      "updatedAt": "2026-12-04T03:10:00+00:00"
+      "updatedAt": "2026-12-05T16:13:00+00:00"
     },
     {
       "id": "retracing-malacca-through-yu-dafu-writings",
@@ -33718,7 +33718,7 @@
         }
       ],
       "publishedAt": "2026-07-25T00:00:00+08:00",
-      "updatedAt": "2026-12-04T03:10:00+00:00"
+      "updatedAt": "2026-12-05T16:13:00+00:00"
     },
     {
       "id": "six-malaysian-drinks-summer-refreshment-guide",
