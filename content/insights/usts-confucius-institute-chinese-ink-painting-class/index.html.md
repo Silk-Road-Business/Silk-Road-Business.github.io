@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/usts-confucius-institute-chinese-ink-painting-class/
 - Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-12-04T11:10:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 李倩
 - Original Source: https://mp.weixin.qq.com/s/F2RM70N1WCPN5TxJyc8JvA
 

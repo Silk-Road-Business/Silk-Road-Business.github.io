@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ql-resources-innofood-park-perak/
 - Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/TjuAA7NxsLbCnvVJnTHQDw
 

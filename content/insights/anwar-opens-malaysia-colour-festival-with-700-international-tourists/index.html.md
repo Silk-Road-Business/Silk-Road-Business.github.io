@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/
 - Published: 2026-07-26T00:00:00+08:00
-- Updated: 2026-12-05T23:41:00+08:00
+- Updated: 2026-12-06T00:13:00+08:00
 - Author: 王思琦
 - Original Source: https://www.orientaldaily.com.my/news/nation/2026/07/26/835835
 

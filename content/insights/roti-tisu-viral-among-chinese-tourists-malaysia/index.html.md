@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/roti-tisu-viral-among-chinese-tourists-malaysia/
 - Published: 2026-07-20T00:00:00+08:00
-- Updated: 2026-12-04T11:10:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://988.com.my/topic/malaysia-news/260720-roti-tisu-become-a-viral-sensation-among-chinese-tourists-in-malaysia/
 

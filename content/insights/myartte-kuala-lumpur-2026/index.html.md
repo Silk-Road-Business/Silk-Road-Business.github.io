@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/myartte-kuala-lumpur-2026/
 - Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-11-25T21:14:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.artte.com.my/
 

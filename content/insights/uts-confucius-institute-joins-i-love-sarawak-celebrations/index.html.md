@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/
 - Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-05T22:10:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 王乐聪
 - Original Source: https://mp.weixin.qq.com/s/nPpi9830gxa-YsnvBaScRQ
 

@@ -512,11 +512,19 @@
 ## Page
 
 - [News: Market Watch](https://silushangxun.com/en/insights/category/market-watch/): News in Market Watch.
+- [Business news regions](https://silushangxun.com/en/insights/regions/): Browse business news by region.
+- [Region: Kuala Lumpur](https://silushangxun.com/en/insights/regions/kuala-lumpur/): Browse 1 content items in Kuala Lumpur.
+- [Region: Malaysia](https://silushangxun.com/en/insights/regions/malaysia/): Browse 2 content items in Malaysia.
 - [News tags](https://silushangxun.com/en/insights/tags/): Browse China–Malaysia news by tag.
 - [Tag: Digital Economy](https://silushangxun.com/en/insights/tags/digital-economy/): News tagged Digital Economy.
 - [Tag: Malaysia](https://silushangxun.com/en/insights/tags/malaysia/): News tagged Malaysia.
+- [Business news topics](https://silushangxun.com/en/insights/topics/): Browse business news by topic.
+- [Topic: Road and Traffic Technology](https://silushangxun.com/en/insights/topics/road-and-traffic-technology/): Browse 1 content items in Road and Traffic Technology.
+- [Topic: Trade Shows](https://silushangxun.com/en/insights/topics/trade-shows/): Browse 1 content items in Trade Shows.
+- [Region: Shah Alam](https://silushangxun.com/en/insights/regions/shah-alam/): Browse 1 content items in Shah Alam.
 - [Tag: Manufacturing](https://silushangxun.com/en/insights/tags/manufacturing/): News tagged Manufacturing.
 - [Tag: Supply Chain](https://silushangxun.com/en/insights/tags/supply-chain/): News tagged Supply Chain.
+- [Topic: Food Manufacturing](https://silushangxun.com/en/insights/topics/food-manufacturing/): Browse 1 content items in Food Manufacturing.
 
 ## Pages
 

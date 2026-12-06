@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/malaysia-henan-association-traditional-chinese-medicine-acupuncture-clinic/
 - Published: 2026-07-22T00:00:00+08:00
-- Updated: 2026-11-24T11:40:00+08:00
+- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/4NcwrxbaUyyYJjepBhPVCQ
 

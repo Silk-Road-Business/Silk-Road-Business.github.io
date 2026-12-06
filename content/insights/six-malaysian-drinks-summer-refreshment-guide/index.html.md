@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/six-malaysian-drinks-summer-refreshment-guide/
 - Published: 2026-07-18T00:00:00+08:00
-- Updated: 2026-12-05T23:41:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/fR2Gh3GwlvPmjuiXxDiMug
 

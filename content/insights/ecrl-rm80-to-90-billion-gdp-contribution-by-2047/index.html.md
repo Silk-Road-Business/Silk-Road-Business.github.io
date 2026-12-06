@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/
 - Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-05T22:10:00+08:00
+- Updated: 2026-12-06T00:13:00+08:00
 - Author: 马来西亚建筑通
 - Original Source: https://mp.weixin.qq.com/s/dbe7EgguiecPqPb4t1Lybw
 

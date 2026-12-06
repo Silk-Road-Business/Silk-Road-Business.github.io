@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/mihas-kuala-lumpur-2026/
 - Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-11-25T21:14:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.matrade.gov.my/ms/about-matrade/press-release/matrade-appoints-new-event-management-team-to-elevate-mihas-as-the-world-s-premier-halal-trade-showcase
 

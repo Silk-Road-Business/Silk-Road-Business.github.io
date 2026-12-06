@@ -6,7 +6,7 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/mondelez-shah-alam-rm90-million-crumb-tower/
 - Published: 2026-09-11T00:00:00+08:00
-- Updated: 2026-11-21T16:05:00+08:00
+- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.mida.gov.my/media-release/mondelez-international-unveils-myr-90-million-investment-in-crumb-tower-deepening-commitment-to-selangor-and-malaysia/
 
