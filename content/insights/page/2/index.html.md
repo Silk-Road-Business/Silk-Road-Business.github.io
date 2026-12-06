@@ -8,7 +8,7 @@
 
 ## 最新商务资讯
 
-![马来西亚的甜，不止一种颜色](https://silushangxun.com/assets/uploads/bb47438cc0b0851b7eed3c226acb2bd9fffe6a91e2e493ae1bac72acf181c130.jpg)
+![数碗甜品配有榴莲、玉米和绿色煎蕊](https://silushangxun.com/assets/uploads/bb47438cc0b0851b7eed3c226acb2bd9fffe6a91e2e493ae1bac72acf181c130.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-25
 
@@ -18,7 +18,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/malaysias-sweetness-beyond-one-color/)
 
-![全利资源在霹雳半港建设总投资高达13亿令吉的创意食品工业园](https://silushangxun.com/assets/uploads/debb0904cd3a29f81a31d5981996960f08e27e81695b216f5734659b950d9ef5.jpg)
+![食品工业园效果图，多栋厂房之间设有货车装卸区](https://silushangxun.com/assets/uploads/debb0904cd3a29f81a31d5981996960f08e27e81695b216f5734659b950d9ef5.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-25
 
@@ -28,7 +28,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/ql-resources-innofood-park-perak/)
 
-![沙巴推动能源转型与总体规划 哈芝芝：2035年再生能源占比达50%](https://silushangxun.com/assets/uploads/8cf737751353ef38ac5832f69181b354bd6fd54c2b1f9fc95b1b818c2a089927.jpg)
+![沙巴首席部长哈芝芝诺身穿浅蓝色上衣、头戴黑色宋谷帽](https://silushangxun.com/assets/uploads/8cf737751353ef38ac5832f69181b354bd6fd54c2b1f9fc95b1b818c2a089927.jpg)
 
 [政策动态](https://silushangxun.com/insights/category/%E6%94%BF%E7%AD%96%E5%8A%A8%E6%80%81/)[市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-25
 
@@ -38,7 +38,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/sabah-energy-transition-master-plan-hajiji-targets-50-renewable-energy-by-2035/)
 
-![欧阳玉靖大使出席中国—马来西亚旅游对话](https://silushangxun.com/assets/uploads/f99ec05a27b7a56eb345e685e2c39261604d07d6695bc53b79a5f3f0b6901671.jpg)
+![讲者站在印有「中国—马来西亚旅游对话」的讲台后发言](https://silushangxun.com/assets/uploads/f99ec05a27b7a56eb345e685e2c39261604d07d6695bc53b79a5f3f0b6901671.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-24
 
@@ -48,7 +48,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/ambassador-ouyang-yujing-attends-china-malaysia-tourism-dialogue/)
 
-![中国—东盟旅游对话在马来西亚兰卡威举行](https://silushangxun.com/assets/uploads/94bfdb765d41b2c11cd62224ececc9869beef87f34538ad6e91acb355ecef90e.jpg)
+![欧阳玉靖在中国—东盟旅游对话讲台前发言](https://silushangxun.com/assets/uploads/94bfdb765d41b2c11cd62224ececc9869beef87f34538ad6e91acb355ecef90e.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-24
 
@@ -58,7 +58,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/china-asean-tourism-dialogue-held-in-langkawi-malaysia/)
 
-![重庆轨道交通与马来西亚Prasarana签署合作备忘，运营体系国际输出](https://silushangxun.com/assets/uploads/d92d189ac5cbaba40b2243da074284888a20f92c033c8755a3e69b4d953ec8f4.jpg)
+![双方代表手持文件夹，在 Prasarana 标志前握手](https://silushangxun.com/assets/uploads/d92d189ac5cbaba40b2243da074284888a20f92c033c8755a3e69b4d953ec8f4.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-24
 
@@ -78,7 +78,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/)
 
-![马来西亚豫商联合会协办中医针灸分享暨义诊活动](https://silushangxun.com/assets/uploads/6550dbf65a6ef3e698dd4d9aee6c103da7b4f230bb5e61527d9198f16b7656b9.jpg)
+![义诊现场，工作人员隔桌为一名就诊者检查手腕](https://silushangxun.com/assets/uploads/6550dbf65a6ef3e698dd4d9aee6c103da7b4f230bb5e61527d9198f16b7656b9.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-22
 
@@ -98,7 +98,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/escape-malaysia-for-a-cool-summer/)
 
-![人手一份Roti tisu拍照打卡 网民：马来西亚印度煎饼之乱封面](https://silushangxun.com/assets/images/fallback-article.svg)
+![](https://silushangxun.com/assets/images/fallback-article.svg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-20
 
@@ -108,7 +108,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/roti-tisu-viral-among-chinese-tourists-malaysia/)
 
-![PTT协作斥2910万令吉 收购中国物流软件](https://silushangxun.com/assets/images/articles/ptt-acquires-chinese-logistics-software-for-rm29-1-million.jpg)
+![物流中心航拍图，外墙标有「PTT HUB 1」](https://silushangxun.com/assets/images/articles/ptt-acquires-chinese-logistics-software-for-rm29-1-million.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-18
 

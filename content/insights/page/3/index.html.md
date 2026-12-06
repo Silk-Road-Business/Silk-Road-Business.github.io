@@ -8,7 +8,7 @@
 
 ## 最新商务资讯
 
-![吉隆坡四个好逛的小众文艺街区](https://silushangxun.com/assets/uploads/06939493b246c95351718465762b4cc9f76d61f712cf22c358cf4d6e291a579e.jpg)
+![High Street Studios 的蓝色店面招牌和玻璃入口](https://silushangxun.com/assets/uploads/06939493b246c95351718465762b4cc9f76d61f712cf22c358cf4d6e291a579e.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-17
 
@@ -28,7 +28,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/four-malaysia-restaurants-loved-by-celebrities/)
 
-![孔院·课堂｜砂科大孔院第三期“中文+水墨画”兴趣班顺利开课](https://silushangxun.com/assets/uploads/3d642bf3fff0d34d8dd1eef8cd0cdf3b76cfdedae6abb8e63d28363a4569b6d7.jpg)
+![题有「福寿双全」的水墨葫芦画](https://silushangxun.com/assets/uploads/3d642bf3fff0d34d8dd1eef8cd0cdf3b76cfdedae6abb8e63d28363a4569b6d7.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-17
 
@@ -38,7 +38,7 @@
 
 [阅读详情 →](https://silushangxun.com/insights/usts-confucius-institute-chinese-ink-painting-class/)
 
-![朱兴龙总领事出席浙江大学国际教育学院与沙巴独中董总战略合作框架协议签署暨“致远”计划研究生社会实践项目授牌仪式](https://silushangxun.com/assets/uploads/ce88f230fda1504302a9376515c0d88a9eeebf95913d33e0071558463e3aa890.jpg)
+![授牌仪式参与者在会场分两排合影](https://silushangxun.com/assets/uploads/ce88f230fda1504302a9376515c0d88a9eeebf95913d33e0071558463e3aa890.jpg)
 
 [文旅商讯](https://silushangxun.com/insights/category/%E6%96%87%E6%97%85%E5%95%86%E8%AE%AF/) 2026-07-17
 

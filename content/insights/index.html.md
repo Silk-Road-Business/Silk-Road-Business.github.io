@@ -98,7 +98,7 @@ MIDA于2026年9月11日发布消息称，亿滋在莎阿南吉百利工厂启用
 
 [阅读详情 →](https://silushangxun.com/insights/retracing-malacca-through-yu-dafu-writings/)
 
-![AirTrunk柔佛项目筹94亿令吉贷款 AI数据中心陷举债竞赛](https://silushangxun.com/assets/uploads/2f5fb1722f1c4fc0cfcc4133e0b5c5591d880399659f41c5a04929dbe4a73e2c.jpg)
+![数据中心园区效果图，成排设备沿建筑外墙排列](https://silushangxun.com/assets/uploads/2f5fb1722f1c4fc0cfcc4133e0b5c5591d880399659f41c5a04929dbe4a73e2c.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-25
 
@@ -108,7 +108,7 @@ MIDA于2026年9月11日发布消息称，亿滋在莎阿南吉百利工厂启用
 
 [阅读详情 →](https://silushangxun.com/insights/airtrunk-johor-data-center-9-billion-loan/)
 
-![马来西亚东铁打造沿线物流枢纽　放眼2047年创造800亿至900亿令吉价值](https://silushangxun.com/assets/uploads/2ce35e18e2e972f16b8961a1574b1d2289b251af04d6ce3e7c90d7aea3ef9705.jpg)
+![白色列车车头旁标有「East Coast Rail Link \(ECRL\)」](https://silushangxun.com/assets/uploads/2ce35e18e2e972f16b8961a1574b1d2289b251af04d6ce3e7c90d7aea3ef9705.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/)[政策动态](https://silushangxun.com/insights/category/%E6%94%BF%E7%AD%96%E5%8A%A8%E6%80%81/) 2026-07-25
 
@@ -118,7 +118,7 @@ MIDA于2026年9月11日发布消息称，亿滋在莎阿南吉百利工厂启用
 
 [阅读详情 →](https://silushangxun.com/insights/ecrl-rm80-to-90-billion-gdp-contribution-by-2047/)
 
-![拥50年工业底蕴　马六甲可成半导体重镇](https://silushangxun.com/assets/uploads/e2b44504d8e22a3f7a19535806145889dc2e205cda2ce931c673bee0caa27b5c.jpg)
+![一名身穿灰色西装、白色衬衫的男子的肖像](https://silushangxun.com/assets/uploads/e2b44504d8e22a3f7a19535806145889dc2e205cda2ce931c673bee0caa27b5c.jpg)
 
 [市场观察](https://silushangxun.com/insights/category/%E5%B8%82%E5%9C%BA%E8%A7%82%E5%AF%9F/) 2026-07-25
 

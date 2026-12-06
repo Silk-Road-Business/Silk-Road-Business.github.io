@@ -39810,7 +39810,7 @@
       "route": "/insights/",
       "language": "zh-CN",
       "kind": "list",
-      "lastModified": "2026-12-05",
+      "lastModified": "2026-12-07",
       "representations": [
         {
           "kind": "html",
@@ -39826,7 +39826,7 @@
       "route": "/insights/page/2/",
       "language": "zh-CN",
       "kind": "list",
-      "lastModified": "2026-12-06",
+      "lastModified": "2026-12-07",
       "representations": [
         {
           "kind": "html",
@@ -39842,7 +39842,7 @@
       "route": "/insights/page/3/",
       "language": "zh-CN",
       "kind": "list",
-      "lastModified": "2026-12-05",
+      "lastModified": "2026-12-07",
       "representations": [
         {
           "kind": "html",
