@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/en/insights/tags/manufacturing/
 - Published: 2026-09-11T00:00:00+08:00
 
-Browse 1 content items tagged Manufacturing.
+News tagged Manufacturing.
 
 ## Body
 

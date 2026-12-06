@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/en/insights/tags/digital-economy/
 - Published: 2026-09-13T00:00:00+08:00
 
-Browse 1 content items tagged Digital Economy.
+News tagged Digital Economy.
 
 ## Body
 

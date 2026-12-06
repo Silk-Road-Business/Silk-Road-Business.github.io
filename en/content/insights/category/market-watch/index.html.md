@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/en/insights/category/market-watch/
 - Published: 2026-09-13T00:00:00+08:00
 
-Browse 2 content items in Market Watch.
+News in Market Watch.
 
 ## Body
 

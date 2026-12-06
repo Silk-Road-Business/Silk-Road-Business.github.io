@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/en/insights/tags/supply-chain/
 - Published: 2026-09-11T00:00:00+08:00
 
-Browse 1 content items tagged Supply Chain.
+News tagged Supply Chain.
 
 ## Body
 

@@ -7,7 +7,7 @@
 - Canonical: https://silushangxun.com/en/insights/tags/malaysia/
 - Published: 2026-09-13T00:00:00+08:00
 
-Browse 2 content items tagged Malaysia.
+News tagged Malaysia.
 
 ## Body
 
