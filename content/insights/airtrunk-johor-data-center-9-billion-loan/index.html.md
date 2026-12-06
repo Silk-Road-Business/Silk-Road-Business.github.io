@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/airtrunk-johor-data-center-9-billion-loan/
-- Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/G0A6H2m7w943Ib9pEGMoFg
+- Published: 2026-07-25T00:00:00+08:00
+- Updated: 2026-12-05
 
 黑石集团旗下AirTrunk为柔佛数据中心项目敲定约94亿令吉贷款，反映AI基础设施扩张推高融资需求与债务风险，国际资本仍看好大马区域枢纽潜力。
 

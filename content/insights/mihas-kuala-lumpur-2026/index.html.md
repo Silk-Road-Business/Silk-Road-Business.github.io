@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/mihas-kuala-lumpur-2026/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.matrade.gov.my/ms/about-matrade/press-release/matrade-appoints-new-event-management-team-to-elevate-mihas-as-the-world-s-premier-halal-trade-showcase
+- Published: 2026-09-13T00:00:00+08:00
+- Reviewed: 2026-09-13
 
 MIHAS展期为9月23日至26日，采购对接涉及食品与配套业务。INSP登记页所列9月11日截止节点已过，会谈安排需向MATRADE确认。
 

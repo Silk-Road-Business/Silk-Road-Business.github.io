@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/deer-smart-technology-m-sdn-bhd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-11-26T14:14:00+08:00
+- Verified: 2026-11-26
 
 德尔智慧科技马来西亚有限公司（Deer Smart Technology (M) Sdn. Bhd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

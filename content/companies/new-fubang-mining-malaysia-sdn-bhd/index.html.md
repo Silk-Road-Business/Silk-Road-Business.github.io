@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/new-fubang-mining-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:58:00+08:00
+- Verified: 2026-11-26
 
 新亚矿业（马来西亚）有限公司（New Fubang Mining (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为能源矿业。
 

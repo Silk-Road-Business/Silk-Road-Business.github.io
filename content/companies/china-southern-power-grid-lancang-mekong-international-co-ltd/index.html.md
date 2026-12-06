@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-southern-power-grid-lancang-mekong-international-co-ltd/
-- Published: 2026-11-26T00:19:00+08:00
-- Updated: 2026-11-26T14:18:00+08:00
+- Verified: 2026-11-26
 
 中国南方电网澜湄国际能源有限责任公司（China Southern Power Grid Lancang-Mekong International Co., Ltd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为电力。
 

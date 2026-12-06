@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/dongfang-electric-international-corporation-malaysia-representative-office/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:11:00+08:00
+- Verified: 2026-11-26
 
 东方电气集团国际合作有限公司马来西亚代表处（Dongfang Electric International Corporation Malaysia Representative Office）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为能源矿业。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/ocean-rich-supplies-sdn-bhd/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:11:00+08:00
+- Verified: 2026-11-26
 
 海丰水产进出口有限公司（Ocean Rich Supplies Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为贸易。
 

@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/gdte-hangzhou-malaysia-2026/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.ehangzhou.gov.cn/2026-09/10/c_298980.htm
+- Published: 2026-09-13T00:00:00+08:00
+- Reviewed: 2026-09-13
 
 杭州数贸会将于9月23日至27日举行，马来西亚列为主宾国之一。MATRADE同期出访团9月14日报名截止。
 

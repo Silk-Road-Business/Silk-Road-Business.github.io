@@ -5,7 +5,7 @@
   "route": "/en/companies/hisense-malayisia-sdn-bhd/",
   "title": "Hisense(Malayisia) Sdn.Bhd.",
   "summary": "Hisense(Malayisia) Sdn.Bhd. is listed as a member in the China Enterprises Chamber of Commerce in Malaysia ordinary member directory dated 22 September 2026. The directory lists its industry as equipment manufacturing.",
-  "body": "\u003Cp\u003EHisense(Malayisia) Sdn.Bhd. is listed as a member in the China Enterprises Chamber of Commerce in Malaysia ordinary member directory dated 22 September 2026. The directory lists its industry as equipment manufacturing.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, ordinary member directory (22 September 2026). This review covered the company name and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>Hisense(Malayisia) Sdn.Bhd. is listed as a member in the China Enterprises Chamber of Commerce in Malaysia ordinary member directory dated 22 September 2026. The directory lists its industry as equipment manufacturing.</p>\n<p>Source: China Enterprises Chamber of Commerce in Malaysia, ordinary member directory (22 September 2026). This review covered the company name and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T16:14:00+00:00",
-  "updatedAt": "2026-11-26T05:59:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\uFF082026\u5E749\u670822\u65E5\uFF09",
+      "target": "马来西亚中资企业总商会普通会员通讯录（2026年9月22日）",
       "targetType": "source",
       "targetId": "ceccm-ordinary-2026-09"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/hisense-malayisia-sdn-bhd/"
+  "canonical": "https://silushangxun.com/en/companies/hisense-malayisia-sdn-bhd/",
+  "verifiedAt": "2026-11-26"
 }

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/suntar-membrane-technology-sdn-bhd/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:22:00+08:00
+- Verified: 2026-11-26
 
 三达膜科技（马来西亚）有限公司（Suntar Membrane Technology Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为环保水处理。
 

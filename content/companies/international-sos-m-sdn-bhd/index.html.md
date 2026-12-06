@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/international-sos-m-sdn-bhd/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:19:00+08:00
+- Verified: 2026-11-26
 
 国际SOS马来西亚（International SOS (M) Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为国际医疗与安全援助服务。
 

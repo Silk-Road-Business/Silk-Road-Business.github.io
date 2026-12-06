@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/prasarana-malaysia-berhad/
-- Published: 2026-09-10T06:51:00+08:00
-- Updated: 2026-11-21T16:05:00+08:00
+- Verified: 2026-09-10
 
 Prasarana Malaysia Berhad 是马来西亚政府全资拥有的公共交通企业集团，业务涉及城市轨道、巴士运营及管理和工程咨询。本条目依据官方公开资料整理。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/landing-consulting-m-sdn-bhd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-11-26T14:15:00+08:00
+- Verified: 2026-11-26
 
 上海兰迪（马来西亚办公室）（Landing Consulting (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为法律咨询。
 

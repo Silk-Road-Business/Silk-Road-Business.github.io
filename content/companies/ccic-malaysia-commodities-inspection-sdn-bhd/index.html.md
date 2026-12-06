@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/ccic-malaysia-commodities-inspection-sdn-bhd/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-26
 
 中国检验认证集团（马）有限公司（CCIC Malaysia Commodities Inspection Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为检验认证。
 

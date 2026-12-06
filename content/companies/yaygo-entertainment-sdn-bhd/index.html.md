@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/yaygo-entertainment-sdn-bhd/
-- Published: 2026-11-26T12:27:00+08:00
-- Updated: 2026-11-26T14:20:00+08:00
+- Verified: 2026-11-26
 
 椰果文化传播有限公司（Yaygo Entertainment Sdn. Bhd.）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为文化、体育和娱乐。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-southern-airlines-kuala-lumpur-office/
-- Published: 2026-11-25T23:52:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-25
 
 中国南方航空吉隆坡营业部（China Southern Airlines Kuala Lumpur Office）列于马来西亚中资企业总商会2026年11月发布的理事单位通讯录中，职务为理事单位。通讯录列示行业为运输物流。
 

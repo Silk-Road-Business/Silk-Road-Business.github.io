@@ -3,9 +3,9 @@
   "slug": "wing-heng-technology-berhad",
   "canonicalUrlKey": "wing-heng-technology-berhad",
   "route": "/companies/wing-heng-technology-berhad/",
-  "title": "\u6C38\u4EA8\u4F73\u90A6\u79D1\u6280\u516C\u53F8",
-  "summary": "\u6C38\u4EA8\u4F73\u90A6\u79D1\u6280\u516C\u53F8\uFF08Wing Heng Technology Berhad\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E749\u670822\u65E5\u7248\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u4E2D\u3002",
-  "body": "\u003Cp\u003E\u6C38\u4EA8\u4F73\u90A6\u79D1\u6280\u516C\u53F8\uFF08Wing Heng Technology Berhad\uFF09\u5217\u4E8E\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A2026\u5E749\u670822\u65E5\u7248\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u4E2D\u3002\u003C/p\u003E\n\u003Cp\u003E\u8D44\u6599\u4F9D\u636E\uFF1A\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u300A\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\u300B\uFF082026\u5E749\u670822\u65E5\u7248\uFF09\u3002\u672C\u8F6E\u6838\u5BF9\u8303\u56F4\u4E3A\u516C\u5F00\u901A\u8BAF\u5F55\u4E2D\u7684\u4F01\u4E1A\u540D\u79F0\uFF0C\u672A\u6838\u9A8C\u4F01\u4E1A\u767B\u8BB0\u3001\u7ECF\u8425\u72B6\u6001\u6216\u4FE1\u7528\u72B6\u51B5\u3002\u003C/p\u003E\n",
+  "title": "永亨佳邦科技公司",
+  "summary": "永亨佳邦科技公司（Wing Heng Technology Berhad）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。",
+  "body": "<p>永亨佳邦科技公司（Wing Heng Technology Berhad）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。</p>\n<p>资料依据：马来西亚中资企业总商会《普通会员通讯录》（2026年9月22日版）。本轮核对范围为公开通讯录中的企业名称，未核验企业登记、经营状态或信用状况。</p>\n",
   "language": "zh-CN",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T16:19:00+00:00",
-  "updatedAt": "2026-12-04T03:40:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55\uFF082026\u5E749\u670822\u65E5\uFF09",
+      "target": "马来西亚中资企业总商会普通会员通讯录（2026年9月22日）",
       "targetType": "source",
       "targetId": "ceccm-ordinary-2026-09"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/companies/wing-heng-technology-berhad/"
+  "canonical": "https://silushangxun.com/companies/wing-heng-technology-berhad/",
+  "verifiedAt": "2026-11-26"
 }

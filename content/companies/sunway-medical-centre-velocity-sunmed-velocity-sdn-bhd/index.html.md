@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/sunway-medical-centre-velocity-sunmed-velocity-sdn-bhd/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:29:00+08:00
+- Verified: 2026-11-26
 
 双威伟乐医疗中心（Sunway Medical Centre Velocity (Sunmed Velocity Sdn Bhd)）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为医院服务。
 

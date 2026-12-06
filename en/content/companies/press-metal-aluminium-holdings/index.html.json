@@ -5,7 +5,7 @@
   "route": "/en/companies/press-metal-aluminium-holdings/",
   "title": "Press Metal Aluminium Holdings",
   "summary": "Press Metal Aluminium Holdings is a constituent of the FTSE Bursa Malaysia KLCI and is listed among its ten largest constituents in the FTSE Russell factsheet (data as at 30 November 2026).",
-  "body": "\u003Cp\u003EPress Metal Aluminium Holdings is a constituent of the FTSE Bursa Malaysia KLCI and is listed among its ten largest constituents in the FTSE Russell factsheet (data as at 30 November 2026).\u003C/p\u003E\n\u003Cp\u003ESource: FTSE Russell, FTSE Bursa Malaysia KLCI factsheet (data as at 30 November 2026). This review covered the company name and its index membership as stated in the source; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>Press Metal Aluminium Holdings is a constituent of the FTSE Bursa Malaysia KLCI and is listed among its ten largest constituents in the FTSE Russell factsheet (data as at 30 November 2026).</p>\n<p>Source: FTSE Russell, FTSE Bursa Malaysia KLCI factsheet (data as at 30 November 2026). This review covered the company name and its index membership as stated in the source; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-12-04T07:29:00+00:00",
-  "updatedAt": "2026-12-04T07:29:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "\u5BCC\u65F6\u7F57\u7D20\u300A\u5BCC\u65F6\u5927\u9A6C\u7EFC\u5408\u6307\u6570\u6982\u51B5\u8868\u300B\uFF08\u6570\u636E\u622A\u81F32026\u5E7411\u670830\u65E5\uFF09",
+      "target": "富时罗素《富时大马综合指数概况表》（数据截至2026年11月30日）",
       "targetType": "source",
       "targetId": "ftse-bursa-malaysia-klci-factsheet-2026-11"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/press-metal-aluminium-holdings/"
+  "canonical": "https://silushangxun.com/en/companies/press-metal-aluminium-holdings/",
+  "verifiedAt": "2026-12-04"
 }

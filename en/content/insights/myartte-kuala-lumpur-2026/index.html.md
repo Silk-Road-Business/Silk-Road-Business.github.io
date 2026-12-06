@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/en/insights/myartte-kuala-lumpur-2026/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: Silk Road Business Editorial Team
 - Original Source: https://www.artte.com.my/
+- Published: 2026-12-05T19:19:17+08:00
+- Originally Published: 2026-09-13T00:00:00+08:00
 
 Road and traffic technology expo at MITEC, Kuala Lumpur, 30 Sep–2 Oct.
 

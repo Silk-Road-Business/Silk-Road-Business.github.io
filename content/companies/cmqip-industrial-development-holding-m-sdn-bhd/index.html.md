@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/cmqip-industrial-development-holding-m-sdn-bhd/
-- Published: 2026-11-26T00:19:00+08:00
-- Updated: 2026-11-26T14:18:00+08:00
+- Verified: 2026-11-26
 
 中马投资控股（马来西亚）有限公司（CMQIP Industrial Development Holding (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为投资、贸易及企业服务。
 

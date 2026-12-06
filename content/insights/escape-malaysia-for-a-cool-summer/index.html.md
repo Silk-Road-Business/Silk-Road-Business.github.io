@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/escape-malaysia-for-a-cool-summer/
-- Published: 2026-07-20T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/W6E6XJiBJlPs6zA25X62lg
+- Published: 2026-07-20T00:00:00+08:00
+- Updated: 2026-09-10
 
 从自然观察与主题建筑认识两处目的地；原图天气、车程和票价属于历史信息，出行前需查询现行安排。
 

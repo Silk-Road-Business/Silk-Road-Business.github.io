@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/mx-fruit-vegetable-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T13:59:00+08:00
+- Verified: 2026-11-26
 
 茂雄果菜（马来西亚）有限公司（MX Fruit Vegetable (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为贸易。
 

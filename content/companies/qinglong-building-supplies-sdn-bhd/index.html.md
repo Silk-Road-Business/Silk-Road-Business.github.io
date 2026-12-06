@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/qinglong-building-supplies-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:09:00+08:00
+- Verified: 2026-11-26
 
 青龙建材马来西亚有限公司（Qinglong Building Supplies Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

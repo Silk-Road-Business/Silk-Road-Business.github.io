@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/kpmg-plt/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:21:00+08:00
+- Verified: 2026-11-26
 
 毕马威马来西亚（KPMG PLT）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为审计、税务及咨询服务。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/land-pacific-development-sdn-bhd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-11-26T14:15:00+08:00
+- Verified: 2026-11-26
 
 太平洋地产有限公司（Land Pacific Development Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为房地产。
 

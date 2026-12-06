@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/demrcia-air-compressor-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-11-26T14:17:00+08:00
+- Verified: 2026-11-26
 
 德玛西亚空压机有限公司（Demrcia Air Compressor Sdn. Bhd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为螺杆空压机。
 

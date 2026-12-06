@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/nokani-ceramic-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-11-26T14:17:00+08:00
+- Verified: 2026-11-26
 
 Nokani Ceramic SDN BHD列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为瓷砖及洁具批发。
 

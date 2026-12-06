@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/four-hidden-arts-neighborhoods-in-kuala-lumpur/
-- Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/tyvvZNYIJGI3tsr6vthrPw
+- Published: 2026-07-17T00:00:00+08:00
+- Updated: 2026-12-05
 
 图文盘点吉隆坡四处由老建筑焕新的文艺地标：REXKL、High Street Studio、中山同乡会和中央市场，涵盖书店、咖啡馆、展览与本地手工艺体验。
 

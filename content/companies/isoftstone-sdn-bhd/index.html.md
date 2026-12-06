@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/isoftstone-sdn-bhd/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:13:00+08:00
+- Verified: 2026-11-26
 
 软通动力马来西亚（iSoftStone Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为数码咨询。
 

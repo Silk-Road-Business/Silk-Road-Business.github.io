@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/jxc-construction-m-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-11-26T14:16:00+08:00
+- Verified: 2026-11-26
 
 JXC Construction (M) Sdn. Bhd. is listed as a member in the China Enterprises Chamber of Commerce in Malaysia ordinary member directory dated 22 September 2026. The directory lists its industry as steel structures.
 

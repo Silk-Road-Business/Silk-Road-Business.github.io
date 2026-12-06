@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/tai-min-tobacco-malaysia-sdn-bhd/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:19:00+08:00
+- Verified: 2026-11-26
 
 大明香烟（马来西亚）有限公司（Tai Min Tobacco (Malaysia) Sdn. Bhd.）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为贸易。
 

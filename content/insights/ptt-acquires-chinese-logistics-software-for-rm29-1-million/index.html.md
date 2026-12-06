@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ptt-acquires-chinese-logistics-software-for-rm29-1-million/
-- Published: 2026-07-18T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.enanyang.my/news/20260717/Finance/1317995
+- Published: 2026-07-18T00:00:00+08:00
+- Updated: 2026-12-05
 
 PTT协作集团拟斥资2910万令吉，向中国vTradEx收购四套物流软件及知识产权，并计划在东南亚等11个国家部署，以强化物流数字化能力与经常性收入。
 

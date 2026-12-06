@@ -5,7 +5,7 @@
   "route": "/en/companies/gd-builders-sdn-bhd/",
   "title": "GD BUILDERS SDN BHD",
   "summary": "GD BUILDERS SDN BHD is listed in the member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.",
-  "body": "\u003Cp\u003EGD BUILDERS SDN BHD is listed in the member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, Ordinary Member Directory (19 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>GD BUILDERS SDN BHD is listed in the member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.</p>\n<p>Source: China Enterprises Chamber of Commerce in Malaysia, Ordinary Member Directory (19 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T15:10:00+00:00",
-  "updatedAt": "2026-12-05T15:16:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "2026\u5E748\u670819\u65E5\u666E\u901A\u4F1A\u5458\u901A\u8BAF\u5F55",
+      "target": "2026年8月19日普通会员通讯录",
       "targetType": "source",
       "targetId": "ceccm-ordinary-2026-08"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/gd-builders-sdn-bhd/"
+  "canonical": "https://silushangxun.com/en/companies/gd-builders-sdn-bhd/",
+  "verifiedAt": "2026-09-12"
 }

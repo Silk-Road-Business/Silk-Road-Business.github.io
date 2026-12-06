@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/darun-engineering-construction-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-11-26T14:17:00+08:00
+- Verified: 2026-11-26
 
 大润工程建设（马来西亚）有限公司（Darun Engineering Construction (Malaysia) Sdn. Bhd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/heng-rui-da-m-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:10:00+08:00
+- Verified: 2026-11-26
 
 恒瑞达马来西亚有限公司（Heng Rui Da (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为贸易。
 

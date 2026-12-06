@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/yunnan-construction-engineering-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T13:59:00+08:00
+- Verified: 2026-11-26
 
 云南建投马来西亚有限公司（Yunnan Construction Engineering (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

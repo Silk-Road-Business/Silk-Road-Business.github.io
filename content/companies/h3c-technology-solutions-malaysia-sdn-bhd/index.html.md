@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/h3c-technology-solutions-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:09:00+08:00
+- Verified: 2026-11-26
 
 新华三技术有限公司马来西亚分公司（H3C Technology Solutions Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为科技通信。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/yunnan-commercial-representative-office-in-kuala-lumpur-malaysia/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:12:00+08:00
+- Verified: 2026-11-26
 
 云南省驻马来西亚（吉隆坡）商务代表处（Yunnan Commercial Representative Office in Kuala Lumpur, Malaysia）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为服务。
 

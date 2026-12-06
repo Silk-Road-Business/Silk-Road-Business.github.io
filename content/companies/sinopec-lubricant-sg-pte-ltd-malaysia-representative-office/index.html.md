@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/sinopec-lubricant-sg-pte-ltd-malaysia-representative-office/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-12-04T11:40:00+08:00
+- Verified: 2026-11-26
 
 中国石化润滑油马来西亚代表处（Sinopec Lubricant (SG) Pte.Ltd Malaysia Representative Office）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。
 

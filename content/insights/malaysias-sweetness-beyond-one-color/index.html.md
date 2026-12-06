@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/malaysias-sweetness-beyond-one-color/
-- Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/Q6OtIV4ZkVCtFEuYgSSOsw
+- Published: 2026-07-25T00:00:00+08:00
+- Updated: 2026-12-05
 
 马来西亚的甜品种类丰富，从煎蕊（Cendol）、甜味印度煎饼到双层糯米糕和巧克力饼干蛋糕，展现多元文化融合下的饮食风味。
 

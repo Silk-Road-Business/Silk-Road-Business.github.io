@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/tang-chinese-education-technology-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-11-26T14:17:00+08:00
+- Verified: 2026-11-26
 
 马来西亚唐风汉语教育科技有限公司（Tang Chinese Education & Technology Malaysia Sdn. Bhd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为教育服务。
 

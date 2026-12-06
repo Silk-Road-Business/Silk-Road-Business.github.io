@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/ibn-development-bhd/
-- Published: 2026-11-26T12:27:00+08:00
-- Updated: 2026-11-26T14:20:00+08:00
+- Verified: 2026-11-26
 
 IBN发展有限公司（IBN Development Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为房地产。
 

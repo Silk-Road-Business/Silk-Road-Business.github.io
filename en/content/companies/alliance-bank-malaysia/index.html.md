@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/alliance-bank-malaysia/
-- Published: 2026-12-04T15:28:00+08:00
-- Updated: 2026-12-04T15:28:00+08:00
+- Verified: 2026-12-04
 
 Alliance Bank Malaysia is one of 20 companies named by FTSE Russell and Bursa Malaysia on 3 December 2026 to join the FTSE Bursa Malaysia KLCI, effective 21 December 2026.
 

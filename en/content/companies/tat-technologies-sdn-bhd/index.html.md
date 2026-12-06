@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/tat-technologies-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-12-04T11:40:00+08:00
+- Verified: 2026-11-26
 
 TAT Technologies Sdn. Bhd. is listed as a member in the China Enterprises Chamber of Commerce in Malaysia ordinary member directory dated 22 September 2026.
 

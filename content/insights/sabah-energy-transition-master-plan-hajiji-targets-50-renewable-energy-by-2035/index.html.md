@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/sabah-energy-transition-master-plan-hajiji-targets-50-renewable-energy-by-2035/
-- Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/s6X5eEdbZF4MZc8IAPamdw
+- Published: 2026-07-25T00:00:00+08:00
+- Updated: 2026-12-06
 
 沙巴首席部长哈芝芝诺宣布，州政府透过「沙巴能源路线图与总体规划2040」推动再生能源发展，目标2035年再生能源占全州发电容量50%，截至2026年7月，沙巴再生能源发电容量约307兆瓦，占全州发电容量约16%。
 

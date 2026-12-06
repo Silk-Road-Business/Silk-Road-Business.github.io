@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/megalift-sdn-bhd/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-26
 
 马加力工程物流有限公司（Megalift Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为运输物流。
 

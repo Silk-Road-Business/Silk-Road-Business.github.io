@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/crrc-kuala-lumpur-maintenance-sdn-bhd/
-- Published: 2026-11-25T23:51:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-25
 
 吉隆坡中车维保有限公司（CRRC Kuala Lumpur Maintenance Sdn Bhd）列于马来西亚中资企业总商会2026年11月发布的理事单位通讯录中，职务为理事单位。通讯录列示行业为装备制造。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-harbour-engineering-chec/
-- Published: 2026-07-26T23:34:00+08:00
-- Updated: 2026-11-25T23:08:00+08:00
+- Verified: 2026-09-12
 
 中国港湾（马来西亚）有限公司（CHEC Construction (M) Sdn Bhd）列于马来西亚中资企业总商会2026年8月更新的副会长单位资料中。通讯录列示行业为建筑。
 

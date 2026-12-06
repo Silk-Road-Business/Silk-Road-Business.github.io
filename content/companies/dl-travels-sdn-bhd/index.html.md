@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/dl-travels-sdn-bhd/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:29:00+08:00
+- Verified: 2026-11-26
 
 马来西亚悠游旅行社有限公司（DL Travels Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为旅行社。
 

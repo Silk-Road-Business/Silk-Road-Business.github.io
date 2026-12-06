@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/excellent-human-resources-sdn-bhd/
-- Published: 2026-11-26T12:27:00+08:00
-- Updated: 2026-11-26T14:21:00+08:00
+- Verified: 2026-11-26
 
 卓越人力资源有限公司（Excellent Human Resources Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为租赁和商务服务。
 

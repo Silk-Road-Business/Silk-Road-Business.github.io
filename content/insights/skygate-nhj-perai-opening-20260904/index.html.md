@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/skygate-nhj-perai-opening-20260904/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.mida.gov.my/media-release/skygate-nhj-technology-sdn-bhd-opens-new-manufacturing-facility-in-penang/
+- Published: 2026-09-13T00:00:00+08:00
+- Reviewed: 2026-09-13
 
 SkyGate NHJ在马来西亚槟城北赖启用约3.6万平方英尺设施，配置水平与五轴数控加工技术，后续建设按企业计划分阶段推进。
 

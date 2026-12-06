@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/rich-marvellous-sdn-bhd/
-- Published: 2026-11-25T23:10:00+08:00
-- Updated: 2026-12-05T23:17:00+08:00
+- Verified: 2026-09-12
 
 Rich Marvellous Sdn Bhd is listed in the member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as trade.
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/bank-of-china-malaysia-bhd/
-- Published: 2026-11-25T23:51:00+08:00
-- Updated: 2026-11-26T13:56:00+08:00
+- Verified: 2026-11-25
 
 马来西亚中国银行有限公司（Bank of China (Malaysia) Bhd）列于马来西亚中资企业总商会2026年11月发布的理事单位通讯录中，职务为副会长单位。通讯录列示行业为金融。
 

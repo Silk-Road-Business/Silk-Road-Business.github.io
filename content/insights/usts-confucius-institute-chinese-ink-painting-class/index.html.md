@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/usts-confucius-institute-chinese-ink-painting-class/
-- Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 李倩
 - Original Source: https://mp.weixin.qq.com/s/F2RM70N1WCPN5TxJyc8JvA
+- Published: 2026-07-17T00:00:00+08:00
+- Updated: 2026-09-10
 
 砂拉越科技大学孔子学院第三期“中文+水墨画”兴趣班开课，以诗词赏析和水墨创作融合教学，兼顾零基础与进阶学员，促进中马文化交流。
 

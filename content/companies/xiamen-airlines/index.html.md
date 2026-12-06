@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/xiamen-airlines/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:58:00+08:00
+- Verified: 2026-11-26
 
 厦门航空吉隆坡办事处（Xiamen Airlines）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为运输物流。
 

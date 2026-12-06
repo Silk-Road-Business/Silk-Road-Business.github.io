@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/jiang-tai-insurance-brokers-co-ltd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T14:00:00+08:00
+- Verified: 2026-11-26
 
 江泰保险经纪股份有限公司（Jiang Tai Insurance Brokers Co., Ltd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为金融。
 

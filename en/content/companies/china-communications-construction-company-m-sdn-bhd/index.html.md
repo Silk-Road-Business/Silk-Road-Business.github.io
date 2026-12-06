@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/china-communications-construction-company-m-sdn-bhd/
-- Published: 2026-11-25T23:51:00+08:00
-- Updated: 2026-11-26T13:56:00+08:00
+- Verified: 2026-11-25
 
 China Communications Construction Company (M) Sdn Bhd is listed as a president unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as construction.
 

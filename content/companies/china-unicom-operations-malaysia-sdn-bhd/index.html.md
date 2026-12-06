@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-unicom-operations-malaysia-sdn-bhd/
-- Published: 2026-11-25T23:52:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-25
 
 中国联通（马来西亚）运营有限公司（China Unicom Operations (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年11月发布的理事单位通讯录中，职务为理事单位。通讯录列示行业为科技通信。
 

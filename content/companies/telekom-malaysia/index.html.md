@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/telekom-malaysia/
-- Published: 2026-12-04T15:29:00+08:00
-- Updated: 2026-12-04T15:29:00+08:00
+- Verified: 2026-12-04
 
 Telekom Malaysia为富时大马综合指数（FBM KLCI）成分股，列于富时罗素该指数概况表（数据截至2026年11月30日）的前十大成分股。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/mango-media-sdn-bhd/
-- Published: 2026-11-26T12:27:00+08:00
-- Updated: 2026-11-26T14:20:00+08:00
+- Verified: 2026-11-26
 
 马来西亚芒果传媒有限公司（Mango Media Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为体育和娱乐。
 

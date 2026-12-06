@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/uts-confucius-institute-joins-i-love-sarawak-celebrations/
-- Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 王乐聪
 - Original Source: https://mp.weixin.qq.com/s/nPpi9830gxa-YsnvBaScRQ
+- Published: 2026-07-24T00:00:00+08:00
+- Updated: 2026-09-10
 
 砂拉越科技大学孔子学院受邀参与“我爱砂拉越”庆祝活动，以书法和剪纸工作坊服务当地学生。活动展现多元文化交流活力，进一步增进青年对中华文化的了解与兴趣。
 

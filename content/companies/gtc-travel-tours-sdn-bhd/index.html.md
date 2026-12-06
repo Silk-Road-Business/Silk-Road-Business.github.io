@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/gtc-travel-tours-sdn-bhd/
-- Published: 2026-07-26T23:34:00+08:00
-- Updated: 2026-11-25T23:08:00+08:00
+- Verified: 2026-09-12
 
 广之旅（马来西亚）有限公司（GTC Travel & Tours Sdn. Bhd.）列于马来西亚中资企业总商会2026年8月更新的会员资料中。通讯录列示行业为旅游。
 

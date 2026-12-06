@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/ben-line-agencies-malaysia-sdn-bhd/
-- Published: 2026-11-26T12:27:00+08:00
-- Updated: 2026-11-26T14:21:00+08:00
+- Verified: 2026-11-26
 
 边行船舶代理公司（Ben Line Agencies (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为交通运输、物流、仓储。
 

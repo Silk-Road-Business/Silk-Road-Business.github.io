@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/pt-swift-marketing-sdn-bhd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T14:00:00+08:00
+- Verified: 2026-11-26
 
 正典燕窝有限公司（PT Swift Marketing Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为贸易。
 

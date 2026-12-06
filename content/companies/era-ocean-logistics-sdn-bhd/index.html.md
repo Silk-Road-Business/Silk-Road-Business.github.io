@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/era-ocean-logistics-sdn-bhd/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:19:00+08:00
+- Verified: 2026-11-26
 
 世纪海洋（Era Ocean Logistics Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为交通运输、物流、仓储。
 

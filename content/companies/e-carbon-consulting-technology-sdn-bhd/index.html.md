@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/e-carbon-consulting-technology-sdn-bhd/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:29:00+08:00
+- Verified: 2026-11-26
 
 易碳咨询与科技有限公司（E Carbon Consulting & Technology Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为可持续发展咨询与技术服务。
 

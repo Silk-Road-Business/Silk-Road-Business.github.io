@@ -5,7 +5,7 @@
   "route": "/en/companies/gf-equipment-rental-sdn-bhd/",
   "title": "GF Equipment Rental Sdn Bhd",
   "summary": "GF Equipment Rental Sdn Bhd is listed in the associate member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as leasing and business services.",
-  "body": "\u003Cp\u003EGF Equipment Rental Sdn Bhd is listed in the associate member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as leasing and business services.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, Associate Member Directory (19 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>GF Equipment Rental Sdn Bhd is listed in the associate member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as leasing and business services.</p>\n<p>Source: China Enterprises Chamber of Commerce in Malaysia, Associate Member Directory (19 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T15:10:00+00:00",
-  "updatedAt": "2026-12-05T15:16:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "2026\u5E748\u670819\u65E5\u8054\u7CFB\u4F1A\u5458\u901A\u8BAF\u5F55",
+      "target": "2026年8月19日联系会员通讯录",
       "targetType": "source",
       "targetId": "ceccm-affiliate-2026-08"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/gf-equipment-rental-sdn-bhd/"
+  "canonical": "https://silushangxun.com/en/companies/gf-equipment-rental-sdn-bhd/",
+  "verifiedAt": "2026-09-12"
 }

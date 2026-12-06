@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/cosh-kuala-lumpur-2026/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://cosh.niosh.com.my/visitor/
+- Published: 2026-09-13T00:00:00+08:00
+- Reviewed: 2026-09-13
 
 COSH 2026将于9月14日至15日在马来西亚吉隆坡MITEC举行。展览免费参观，涵盖安全设备、防护用品及工作场所技术。
 

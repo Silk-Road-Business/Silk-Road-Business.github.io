@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/hollyfoods-international-trading-m-sdn-bhd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-12-04T11:40:00+08:00
+- Verified: 2026-11-26
 
 好利福国际贸易马来西亚私人有限公司（Hollyfoods International Trading (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。
 

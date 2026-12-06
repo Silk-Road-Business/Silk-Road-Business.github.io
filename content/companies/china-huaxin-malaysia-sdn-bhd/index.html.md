@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-huaxin-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:07:00+08:00
+- Verified: 2026-11-26
 
 中国华信马来西亚有限公司（China Huaxin Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为科技通信。
 

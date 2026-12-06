@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/mcte-2026-kuala-lumpur/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://worldtradecentrekl.com/events/
+- Published: 2026-09-13T00:00:00+08:00
+- Updated: 2026-09-13
 
 MCTE展期为9月17日至19日，相关专展涵盖建材五金和食品饮料。计划到场的企业可按产品范围筛选专展，并确认入场及现场安排。
 

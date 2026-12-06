@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/zhonghe-engineering-construction-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T13:58:00+08:00
+- Verified: 2026-11-26
 
 中和工程建设马来西亚有限公司（中国核工业二三建设有限公司）（Zhonghe Engineering & Construction Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

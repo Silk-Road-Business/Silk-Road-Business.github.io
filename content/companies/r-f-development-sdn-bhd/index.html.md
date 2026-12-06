@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/r-f-development-sdn-bhd/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:58:00+08:00
+- Verified: 2026-11-26
 
 马来西亚富力房地产开发有限公司（R&F Development Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为房地产。
 

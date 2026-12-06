@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/sinopec-engineering-group-malaysia-sdn-bhd/
-- Published: 2026-11-25T23:51:00+08:00
-- Updated: 2026-11-26T13:57:00+08:00
+- Verified: 2026-11-25
 
 中石化炼化工程（集团）马来西亚公司（Sinopec Engineering Group Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年11月发布的理事单位通讯录中，职务为理事单位。通讯录列示行业为建筑。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/crec-geotechnical-engineering-m-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:08:00+08:00
+- Verified: 2026-11-26
 
 中铁（马来西亚）岩土工程有限公司（CREC Geotechnical Engineering (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

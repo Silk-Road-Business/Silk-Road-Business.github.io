@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/sunway-medical-centre-sdn-bhd/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:19:00+08:00
+- Verified: 2026-11-26
 
 双威医疗中心（Sunway Medical Centre Sdn. Bhd.）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为医疗和社会工作。
 

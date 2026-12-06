@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/crrc-rolling-stock-center-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:13:00+08:00
-- Updated: 2026-11-26T13:58:00+08:00
+- Verified: 2026-11-26
 
 马来西亚中车轨道交通装备有限公司（CRRC Rolling Stock Center (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为装备制造。
 

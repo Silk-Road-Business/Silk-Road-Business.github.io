@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/longi-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:10:00+08:00
+- Verified: 2026-11-26
 
 马来西亚隆基私人有限公司（LONGi Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为制造业。
 

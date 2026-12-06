@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/ernst-young-tax-consultants-sdn-bhd/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:19:00+08:00
+- Verified: 2026-11-26
 
 安永税务咨询有限公司（Ernst & Young Tax Consultants Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为租赁和商务服务。
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/en/companies/malaysia-china-chamber-of-commerce/
-- Published: 2026-11-26T14:55:00+08:00
-- Updated: 2026-11-27T05:17:00+08:00
+- Verified: 2026-11-26
 
 The Malaysia-China Chamber of Commerce (MCCC) is a Malaysian chamber of commerce. Its website lists a national council and 10 state branches: Johor, Kedah-Perlis, Kelantan, Melaka, Pahang, Penang, Perak, Sabah, Sarawak and Terengganu.
 

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/jiangxi-construction-international-engineering-m-sdn-bhd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-11-26T14:16:00+08:00
+- Verified: 2026-11-26
 
 江西建工国际工程马来西亚有限责任公司（Jiangxi Construction International Engineering (M) SDN. BHD.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

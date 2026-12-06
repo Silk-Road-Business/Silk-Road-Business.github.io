@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/hunan-construction-engineering-m-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:09:00+08:00
+- Verified: 2026-11-26
 
 湖南建工集团马来西亚有限公司（Hunan Construction Engineering (M) Sdn. Bhd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

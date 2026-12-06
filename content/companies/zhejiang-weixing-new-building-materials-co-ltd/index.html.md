@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/zhejiang-weixing-new-building-materials-co-ltd/
-- Published: 2026-11-26T00:17:00+08:00
-- Updated: 2026-11-26T14:14:00+08:00
+- Verified: 2026-11-26
 
 浙江伟星新型建材股份有限公司（Zhejiang Weixing New Building Materials Co.,Ltd.）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑材料。
 

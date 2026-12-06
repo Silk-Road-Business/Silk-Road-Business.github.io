@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/four-malaysia-restaurants-loved-by-celebrities/
-- Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/JpjT1-vzMPK1qblNcD0fhw
+- Published: 2026-07-17T00:00:00+08:00
+- Updated: 2026-09-10
 
 按四家整理原有餐馆图文，保留历史照片，补充可读正文及数量、编号勘误；价格和营业安排需另向商家确认。
 

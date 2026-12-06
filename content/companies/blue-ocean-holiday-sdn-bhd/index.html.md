@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/blue-ocean-holiday-sdn-bhd/
-- Published: 2026-11-26T12:28:00+08:00
-- Updated: 2026-11-26T14:29:00+08:00
+- Verified: 2026-11-26
 
 千寻商旅有限公司（Blue Ocean Holiday Sdn Bhd）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为旅游。
 

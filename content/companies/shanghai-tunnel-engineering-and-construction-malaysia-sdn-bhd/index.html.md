@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/shanghai-tunnel-engineering-and-construction-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:08:00+08:00
+- Verified: 2026-11-26
 
 上海隧道工程与建设（马来西亚）有限公司（Shanghai Tunnel Engineering and Construction (Malaysia) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

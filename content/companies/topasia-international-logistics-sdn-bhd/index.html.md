@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/topasia-international-logistics-sdn-bhd/
-- Published: 2026-11-26T00:18:00+08:00
-- Updated: 2026-12-04T11:40:00+08:00
+- Verified: 2026-11-26
 
 冠亚物流有限公司（Topasia International Logistics Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。
 

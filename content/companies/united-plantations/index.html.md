@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/united-plantations/
-- Published: 2026-12-04T15:28:00+08:00
-- Updated: 2026-12-04T15:28:00+08:00
+- Verified: 2026-12-04
 
 United Plantations列于富时罗素与马来西亚交易所2026年12月3日公布的富时大马综合指数（FBM KLCI）新增成分股名单，自2026年12月21日起纳入该指数。
 

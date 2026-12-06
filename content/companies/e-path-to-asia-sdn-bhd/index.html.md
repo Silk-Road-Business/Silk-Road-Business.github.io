@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/e-path-to-asia-sdn-bhd/
-- Published: 2026-11-26T00:15:00+08:00
-- Updated: 2026-11-26T14:07:00+08:00
+- Verified: 2026-11-26
 
 E Path to Asia Sdn Bhd列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为贸易。
 

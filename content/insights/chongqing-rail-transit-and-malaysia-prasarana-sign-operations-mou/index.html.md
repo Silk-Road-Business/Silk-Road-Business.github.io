@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/chongqing-rail-transit-and-malaysia-prasarana-sign-operations-mou/
-- Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/PVIKEGv_KUtTRyT6fQCZRg
+- Published: 2026-07-24T00:00:00+08:00
+- Updated: 2026-09-10
 
 重庆轨道交通与马来西亚国家基建公司签署合作备忘录，围绕单轨运营管理、资产管理、预测性维修、数字化运营和人才培养开展合作，显示中国轨道交通国际化正从工程建设走向运营体系输出。
 

@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/myartte-kuala-lumpur-2026/
-- Published: 2026-09-13T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.artte.com.my/
+- Published: 2026-09-13T00:00:00+08:00
+- Reviewed: 2026-09-13
 
 MyARTTE将于9月30日至10月2日在马来西亚吉隆坡MITEC举行，主题包括智能交通、道路维护与停车技术，会议及观众登记分别设置。
 

@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/retracing-malacca-through-yu-dafu-writings/
-- Published: 2026-07-26T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 马来西亚旅游局
 - Original Source: https://mp.weixin.qq.com/s/GCc1wJoMovb2EvLmgSxGiw
+- Published: 2026-07-26T00:00:00+08:00
+- Updated: 2026-09-10
 
 文章以郁达夫1940年南洋游记为线索，重走从吉隆坡到马六甲的旅程，串联橡胶园、古城遗迹、鸡场街夜市与河上灯影，展现文学记忆与今日旅行的交汇。
 

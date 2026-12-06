@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/shanghai-sus-environment-co-ltd/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:13:00+08:00
+- Verified: 2026-11-26
 
 上海康恒环境股份有限公司（Shanghai SUS Environment Co., Ltd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为新能源。
 

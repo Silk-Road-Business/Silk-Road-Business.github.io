@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/gd-builders-sdn-bhd/
-- Published: 2026-07-26T23:34:00+08:00
-- Updated: 2026-11-25T23:08:00+08:00
+- Verified: 2026-09-12
 
 上海广地基础工程有限公司（GD BUILDERS SDN BHD）列于马来西亚中资企业总商会2026年8月更新的会员资料中。通讯录列示行业为建筑。
 

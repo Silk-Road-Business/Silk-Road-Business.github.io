@@ -5,7 +5,7 @@
   "route": "/en/companies/guanglei-steel-structure-engineering-m-sdn-bhd/",
   "title": "Guanglei Steel Structure Engineering (M) Sdn Bhd",
   "summary": "Guanglei Steel Structure Engineering (M) Sdn Bhd is listed as a committee unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as steel manufacturing.",
-  "body": "\u003Cp\u003EGuanglei Steel Structure Engineering (M) Sdn Bhd is listed as a committee unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as steel manufacturing.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, committee directory (published November 2026). This review covered the company name, position and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>Guanglei Steel Structure Engineering (M) Sdn Bhd is listed as a committee unit in the China Enterprises Chamber of Commerce in Malaysia committee directory published in November 2026. The directory lists its industry as steel manufacturing.</p>\n<p>Source: China Enterprises Chamber of Commerce in Malaysia, committee directory (published November 2026). This review covered the company name, position and listed industry in the public directory; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T15:52:00+00:00",
-  "updatedAt": "2026-11-26T05:57:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "\u9A6C\u6765\u897F\u4E9A\u4E2D\u8D44\u4F01\u4E1A\u603B\u5546\u4F1A\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55\uFF082026\u5E7411\u6708\u53D1\u5E03\uFF09",
+      "target": "马来西亚中资企业总商会理事单位通讯录（2026年11月发布）",
       "targetType": "source",
       "targetId": "ceccm-committee-2026-11"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/guanglei-steel-structure-engineering-m-sdn-bhd/"
+  "canonical": "https://silushangxun.com/en/companies/guanglei-steel-structure-engineering-m-sdn-bhd/",
+  "verifiedAt": "2026-11-25"
 }

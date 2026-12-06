@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/wong-partners/
-- Published: 2026-11-26T12:26:00+08:00
-- Updated: 2026-11-26T14:18:00+08:00
+- Verified: 2026-11-26
 
 贝克∙麦坚时国际律师事务所马来西亚成员所（Wong & Partners）列于马来西亚中资企业总商会2026年联系会员通讯录中。通讯录列示行业为租赁和商务服务。
 

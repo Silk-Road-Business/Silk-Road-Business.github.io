@@ -5,10 +5,9 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ql-resources-innofood-park-perak/
-- Published: 2026-07-25T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/TjuAA7NxsLbCnvVJnTHQDw
+- Published: 2026-07-25T00:00:00+08:00
 
 全利资源在霹雳半港建设总投资13亿令吉的创意食品工业园，计划10年内将年产能从5万吨提升至18万吨，打造未来的永续蛋白食品制造基地。
 

@@ -5,10 +5,9 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/mondelez-shah-alam-rm90-million-crumb-tower/
-- Published: 2026-09-11T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://www.mida.gov.my/media-release/mondelez-international-unveils-myr-90-million-investment-in-crumb-tower-deepening-commitment-to-selangor-and-malaysia/
+- Published: 2026-09-11T00:00:00+08:00
 
 MIDA于2026年9月11日发布消息称，亿滋在莎阿南吉百利工厂启用投资9000万令吉的巧克力原料生产设施，推进原料本地生产与供应链能力建设。
 

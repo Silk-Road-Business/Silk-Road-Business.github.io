@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/en/insights/mondelez-shah-alam-rm90-million-crumb-tower/
-- Published: 2026-09-11T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: Silk Road Business Editorial Team
 - Original Source: https://www.mida.gov.my/media-release/mondelez-international-unveils-myr-90-million-investment-in-crumb-tower-deepening-commitment-to-selangor-and-malaysia/
+- Published: 2026-12-05T19:19:17+08:00
+- Originally Published: 2026-09-11T00:00:00+08:00
 
 Mondelez opens a RM90 million chocolate-ingredient facility at its Cadbury plant, per MIDA.
 

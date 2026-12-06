@@ -5,7 +5,7 @@
   "route": "/en/companies/malaysia-china-chamber-of-commerce/",
   "title": "Malaysia-China Chamber of Commerce",
   "summary": "The Malaysia-China Chamber of Commerce (MCCC) is a Malaysian chamber of commerce. Its website lists a national council and 10 state branches: Johor, Kedah-Perlis, Kelantan, Melaka, Pahang, Penang, Perak, Sabah, Sarawak and Terengganu.",
-  "body": "\u003Cp\u003EThe Malaysia-China Chamber of Commerce (MCCC) is a Malaysian chamber of commerce. Its website lists a national council and 10 state branches: Johor, Kedah-Perlis, Kelantan, Melaka, Pahang, Penang, Perak, Sabah, Sarawak and Terengganu.\u003C/p\u003E\n\u003Cp\u003ESource: the chamber\u0026#39;s website and public directories. This review covered the name, website and publicly listed organisational details; registration status was not verified.\u003C/p\u003E\n",
+  "body": "<p>The Malaysia-China Chamber of Commerce (MCCC) is a Malaysian chamber of commerce. Its website lists a national council and 10 state branches: Johor, Kedah-Perlis, Kelantan, Melaka, Pahang, Penang, Perak, Sabah, Sarawak and Terengganu.</p>\n<p>Source: the chamber&#39;s website and public directories. This review covered the name, website and publicly listed organisational details; registration status was not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-26T06:55:00+00:00",
-  "updatedAt": "2026-11-26T21:17:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "\u9A6C\u6765\u897F\u4E9A-\u4E2D\u56FD\u603B\u5546\u4F1A\u5B98\u7F51",
+      "target": "马来西亚-中国总商会官网",
       "targetType": "source",
       "targetId": "mccc-website"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/malaysia-china-chamber-of-commerce/"
+  "canonical": "https://silushangxun.com/en/companies/malaysia-china-chamber-of-commerce/",
+  "verifiedAt": "2026-11-26"
 }

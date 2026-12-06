@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/china-railway-11th-bureau-group-malaysia-sdn-bhd/
-- Published: 2026-11-26T00:14:00+08:00
-- Updated: 2026-11-26T13:59:00+08:00
+- Verified: 2026-11-26
 
 中铁十一局集团马来西亚有限公司（China Railway 11TH Bureau Group Malaysia Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为建筑。
 

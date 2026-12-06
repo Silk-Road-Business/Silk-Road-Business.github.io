@@ -5,10 +5,9 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/zhejiang-university-and-sabah-chinese-schools-launch-zhiyuan-program/
-- Published: 2026-07-17T00:00:00+08:00
-- Updated: 2026-12-06T00:14:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/R-2CE_PxLcYEhZchDUjNKg
+- Published: 2026-07-17T00:00:00+08:00
 
 中国驻哥打基纳巴卢总领事朱兴龙出席浙大国际教育学院与沙巴独中董总合作签约及“致远”计划授牌仪式，推动中沙教育交流与研究生社会实践。
 

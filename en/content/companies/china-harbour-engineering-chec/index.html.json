@@ -5,7 +5,7 @@
   "route": "/en/companies/china-harbour-engineering-chec/",
   "title": "CHEC Construction (M) Sdn Bhd",
   "summary": "CHEC Construction (M) Sdn Bhd is listed in the vice-president member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.",
-  "body": "\u003Cp\u003ECHEC Construction (M) Sdn Bhd is listed in the vice-president member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.\u003C/p\u003E\n\u003Cp\u003ESource: China Enterprises Chamber of Commerce in Malaysia, Council Member Directory (6 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.\u003C/p\u003E\n",
+  "body": "<p>CHEC Construction (M) Sdn Bhd is listed in the vice-president member directory of the China Enterprises Chamber of Commerce in Malaysia, updated in August 2026. The directory lists its industry as construction.</p>\n<p>Source: China Enterprises Chamber of Commerce in Malaysia, Council Member Directory (6 August 2026). This review covered the company name and the details listed in the public directory; company registration, operating status and creditworthiness were not verified.</p>\n",
   "language": "en",
   "type": "company",
   "collection": "companies",
@@ -14,8 +14,8 @@
   "author": null,
   "authorType": null,
   "organization": null,
-  "publishedAt": "2026-11-25T15:09:00+00:00",
-  "updatedAt": "2026-12-05T15:16:00+00:00",
+  "publishedAt": null,
+  "updatedAt": null,
   "expiresAt": null,
   "reviewedAt": null,
   "originalSource": null,
@@ -35,11 +35,12 @@
     },
     {
       "type": "cites",
-      "target": "2026\u5E748\u67086\u65E5\u7406\u4E8B\u5355\u4F4D\u901A\u8BAF\u5F55",
+      "target": "2026年8月6日理事单位通讯录",
       "targetType": "source",
       "targetId": "ceccm-committee-2026-08"
     }
   ],
   "media": [],
-  "canonical": "https://silushangxun.com/en/companies/china-harbour-engineering-chec/"
+  "canonical": "https://silushangxun.com/en/companies/china-harbour-engineering-chec/",
+  "verifiedAt": "2026-09-12"
 }

@@ -5,8 +5,7 @@
 - Type: company
 - Review Status: published
 - Canonical: https://silushangxun.com/companies/xd-power-transmission-m-sdn-bhd/
-- Published: 2026-11-26T00:16:00+08:00
-- Updated: 2026-11-26T14:10:00+08:00
+- Verified: 2026-11-26
 
 西安西电输电系统马来西亚公司（XD Power Transmission (M) Sdn Bhd）列于马来西亚中资企业总商会2026年9月22日版普通会员通讯录中。通讯录列示行业为电力。
 

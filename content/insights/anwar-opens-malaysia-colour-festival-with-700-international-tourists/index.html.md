@@ -5,10 +5,10 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/anwar-opens-malaysia-colour-festival-with-700-international-tourists/
-- Published: 2026-07-26T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 王思琦
 - Original Source: https://www.orientaldaily.com.my/news/nation/2026/07/26/835835
+- Published: 2026-07-26T00:00:00+08:00
+- Updated: 2026-12-05
 
 首相安华在独立广场主持2026大马色彩节开幕暨大游行，活动汇集3500名舞蹈员，并吸引超过700名国际游客体验马来西亚多元文化。
 

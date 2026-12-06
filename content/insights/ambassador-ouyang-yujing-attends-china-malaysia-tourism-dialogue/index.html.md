@@ -5,10 +5,9 @@
 - Type: post
 - Review Status: published
 - Canonical: https://silushangxun.com/insights/ambassador-ouyang-yujing-attends-china-malaysia-tourism-dialogue/
-- Published: 2026-07-24T00:00:00+08:00
-- Updated: 2026-12-06T00:13:00+08:00
 - Author: 丝路商讯编辑部
 - Original Source: https://mp.weixin.qq.com/s/F3ZnVcb479dYGUlo1RJXmg
+- Published: 2026-07-24T00:00:00+08:00
 
 7月22日，中国—马来西亚旅游对话在兰卡威举行，两国政府旅游部门及业界代表300余人出席。与会方提出加强航班联通和旅游合作，推动双向客流与人文交流。
 
