@@ -1662,13 +1662,6 @@ html[lang="en"] .hero::after {
   overflow-wrap: anywhere;
 }
 
-.article-tags__list a:not(.tag) {
-  display: inline-block;
-  padding-block: 4px;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 @media (max-width: 980px) {
   .tag-index-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2114,12 +2107,6 @@ html[lang="en"] .hero::after {
   border-radius: 6px;
   list-style: none;
   cursor: pointer;
-}
-
-.lang-switch .lang-switch__article-trigger {
-  gap: 4px;
-  min-height: 44px;
-  white-space: nowrap;
 }
 
 .lang-switch summary::-webkit-details-marker {
