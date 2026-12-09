@@ -6,11 +6,18 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/en/services/
 - Published: 2026-12-06T23:13:00+08:00
-- Updated: 2026-12-07T00:35:00+08:00
+- Updated: 2026-12-09T19:11:00+08:00
 
-We help companies doing business in China and Malaysia find partners and build digital tools for their operations.
+We help companies set up in Malaysia, find business partners in China and Malaysia, and build digital tools for their operations.
 
 ## Body
+
+#### [Business Setup Services](<https://silushangxun.com/en/services/#business-setup>)
+
+- Company registration support in Malaysia. We help you prepare your proposed company name, business activities, and details of directors and shareholders, and explain the incorporation process and documents required.
+- ESD company registration support. If you plan to hire expatriates in Malaysia, we help you understand the employer registration process with the Immigration Department’s Expatriate Services Division (ESD) and prepare the company documents.
+
+When you get in touch, tell us whether your company is already registered in Malaysia and what business activities or roles you are planning.
 
 #### [Business Matchmaking](<https://silushangxun.com/en/services/#matchmaking>)
 

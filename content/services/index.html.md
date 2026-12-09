@@ -6,11 +6,18 @@
 - Review Status: published
 - Canonical: https://silushangxun.com/services/
 - Published: 2026-12-06T23:13:00+08:00
-- Updated: 2026-12-07T00:35:00+08:00
+- Updated: 2026-12-09T19:11:00+08:00
 
-面向开展中马业务的企业，我们提供商务对接与企业数字化服务。
+我们为开展中马业务的企业提供马来西亚落地、商务对接和企业数字化服务。
 
 ## Body
+
+#### [企业落地服务](<https://silushangxun.com/services/#business-setup>)
+
+- 马来西亚公司注册协助。协助梳理拟用公司名称、业务范围、董事及股东资料，并说明注册流程和所需文件。
+- ESD 企业注册协助。面向计划在马来西亚聘用外籍员工的企业，协助了解马来西亚移民局外籍人才服务部门（ESD）的雇主注册流程，整理公司申请材料。
+
+咨询时，请说明公司是否已在马来西亚注册，以及计划开展的业务或拟聘用的岗位。
 
 #### [商务对接服务](<https://silushangxun.com/services/#matchmaking>)
 

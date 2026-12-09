@@ -1097,8 +1097,8 @@
 
 ## Pages
 
-- [Business Services](https://silushangxun.com/en/services/): We help companies doing business in China and Malaysia find partners and build digital tools for their operations.
-- [企业服务](https://silushangxun.com/services/): 面向开展中马业务的企业，我们提供商务对接与企业数字化服务。
+- [Business Services](https://silushangxun.com/en/services/): We help companies set up in Malaysia, find business partners in China and Malaysia, and build digital tools for their operations.
+- [企业服务](https://silushangxun.com/services/): 我们为开展中马业务的企业提供马来西亚落地、商务对接和企业数字化服务。
 - [Copyright and republication](https://silushangxun.com/en/copyright/): How we credit sources, handle republication of our work and respond to copyright concerns.
 - [Corrections and updates](https://silushangxun.com/en/corrections/): How readers, companies and sources can request a correction, and how we update our records.
 - [Editorial policy](https://silushangxun.com/en/editorial-policy/): How Silk Road Business selects stories, reviews sources and identifies commercial material.
