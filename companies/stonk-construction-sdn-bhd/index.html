@@ -14,6 +14,27 @@ gtag('consent', 'default', {
   'wait_for_update': 500
 });
 </script>
+<script>
+(function () {
+const destination = new URL("/companies/stonk-construction-sdn-bhd/", location.origin);
+
+const campaignKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_id', 'utm_content'];
+const incoming = new URL(location.href);
+for (const key of campaignKeys) {
+  const value = incoming.searchParams.get(key);
+  if (value && /^[a-z][a-z0-9_.-]{0,63}$/i.test(value) && !/\d{6}/.test(value)) {
+    destination.searchParams.set(key, value);
+  }
+}
+let origin = '';
+try {
+  const referrer = new URL(document.referrer);
+  if (referrer.protocol === 'https:' || referrer.protocol === 'http:') origin = referrer.origin + '/';
+} catch (_) {}
+gtag('set', {page_location: destination.href, page_referrer: origin});
+
+})();
+</script>
 <!-- bukit:analytics:google-consent:default:head:end --><!-- bukit:analytics:google-analytics:G-MCQMG3QT3X:head:start -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MCQMG3QT3X"></script>
 <script data-bukit-page-title="Stonk Construction Sdn Bhd｜企业资料 ｜ 丝路商讯">

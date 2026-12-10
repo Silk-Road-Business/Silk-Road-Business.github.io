@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const storageKey = 'srbiz.analytics-consent.v1';
+  const legacyKey = 'srbiz.analytics-consent.v1';
   const denied = Object.freeze({
     analytics_storage: 'denied',
     ad_storage: 'denied',
@@ -27,119 +27,179 @@
     window.gtag('consent', 'update', values);
   }
 
-  // Only used if localStorage refuses both the denial and removal of an old grant.
-  const vetoCookie = 'srbiz_analytics_revoked';
-  function hasVeto() {
+  const preferenceKey = 'srbiz.analytics-consent.v2';
+  const grantKey = 'grant';
+  const database = new Promise(resolve => {
     try {
-      return document.cookie.split(';').some(item => item.trim() === vetoCookie + '=1');
+      const request = indexedDB.open(preferenceKey, 1);
+      request.onupgradeneeded = () => request.result.createObjectStore('consent');
+      request.onsuccess = () => request.result && resolve(request.result);
+      request.onerror = request.onblocked = () => resolve(null);
     } catch (_) {
-      return false;
+      resolve(null);
     }
-  }
+  });
 
-  function readChoice() {
-    if (hasVeto()) return 'analytics-denied';
-    try {
-      const record = JSON.parse(localStorage.getItem(storageKey));
-      if (record && (record.value === 'analytics-granted' || record.value === 'analytics-denied')) {
-        return record.value;
-      }
-    } catch (_) {
-      // Keep the privacy-safe denied defaults when browser storage is unavailable.
-    }
-    return null;
-  }
-
-  let volatileDenial = false;
+  let choice = null;
+  let temporary = null;
   let channel;
   try {
-    if (window.BroadcastChannel) channel = new window.BroadcastChannel(storageKey);
+    if (window.BroadcastChannel) channel = new window.BroadcastChannel(preferenceKey);
   } catch (_) {
-    // Storage events still handle persisted choices.
+    // Storage events still cover changes to localStorage.
   }
 
-  function currentChoice() {
-    return volatileDenial ? 'analytics-denied' : readChoice();
-  }
-
-  function saveChoice(value) {
+  function readLocal(key = preferenceKey) {
     try {
-      const record = JSON.stringify({ value, updatedAt: new Date().toISOString() });
-      localStorage.setItem(storageKey, record);
-      return localStorage.getItem(storageKey) === record;
+      return JSON.parse(localStorage.getItem(key));
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function writeLocal(record) {
+    try {
+      const json = JSON.stringify(record);
+      localStorage.setItem(preferenceKey, json);
+      return localStorage.getItem(preferenceKey) === json;
     } catch (_) {
       return false;
     }
   }
 
-  function notifyPeers(message) {
-    if (channel) channel.postMessage(message);
-  }
-
-  function rejectAnalytics() {
-    updateConsent(denied);
-    if (saveChoice('analytics-denied')) return true;
-    try {
-      // Removing the stale grant needs no quota and emits a native storage event.
-      localStorage.removeItem(storageKey);
-      if (localStorage.getItem(storageKey) === null) return true;
-    } catch (_) {
-      // A browser policy can also prevent removal.
-    }
-    try {
-      document.cookie = vetoCookie + '=1; Path=/; Max-Age=34560000; SameSite=Strict; Secure';
-    } catch (_) {}
-    const persisted = hasVeto();
-    volatileDenial = !persisted;
-    notifyPeers(persisted ? 'sync' : 'deny');
-    return persisted;
-  }
-
-  function acceptAnalytics() {
-    const saved = saveChoice('analytics-granted');
-    const liftedVeto = hasVeto();
-    if (liftedVeto) {
-      // Only an explicit, persisted grant may lift the fallback veto.
-      if (!saved) return false;
+  async function transaction(mode, action) {
+    const db = await database;
+    if (!db) return null;
+    return new Promise(resolve => {
       try {
-        document.cookie = vetoCookie + '=; Path=/; Max-Age=0; SameSite=Strict; Secure';
-      } catch (_) {}
-      if (hasVeto()) return false;
-    }
-    volatileDenial = false;
-    updateConsent(analyticsGranted);
-    if (saved && liftedVeto) notifyPeers('sync');
-    return true;
+        const tx = db.transaction('consent', mode);
+        const store = tx.objectStore('consent');
+        const request = store.get(grantKey);
+        let result = null;
+        tx.onabort = tx.onerror = () => resolve(null);
+        tx.oncomplete = () => resolve(result);
+        request.onsuccess = () => {
+          try {
+            result = action(store, request.result);
+          } catch (_) {
+            tx.abort();
+          }
+        };
+      } catch (_) {
+        resolve(null);
+      }
+    });
   }
 
-  window.SRBizConsent = Object.freeze({ acceptAnalytics, rejectAnalytics, current: currentChoice });
+  function applyChoice(value) {
+    if (value === choice) return;
+    choice = value;
+    updateConsent(value === 'analytics-granted' ? analyticsGranted : denied);
+  }
 
-  if (channel) channel.onmessage = function (event) {
-    if (event.data === 'deny') {
-      // This tab may still be able to retire a grant that the sender could not change.
-      volatileDenial = !saveChoice('analytics-denied');
+  let selection = Promise.resolve();
+  let pendingWithdrawals = 0;
+
+  function enqueueChoice(action) {
+    selection = selection.then(action).catch(() => false);
+    return selection;
+  }
+
+  let readVersion = 0;
+  async function syncChoice() {
+    const version = ++readVersion;
+    const grant = await transaction('readonly', (_, record) => record);
+    if (version !== readVersion || pendingWithdrawals) return;
+    const local = readLocal();
+    // Never restore legacy grants or grant without both matching records.
+    if (typeof grant === 'string' && local?.grant === grant && temporary !== grant) {
+      applyChoice('analytics-granted');
+    } else if (local?.denied || readLocal(legacyKey)?.value === 'analytics-denied' || temporary) {
+      applyChoice('analytics-denied');
+    } else {
+      applyChoice(null);
     }
-    else if (event.data !== 'sync') return;
-    // An unrelated or delayed sync must never clear a volatile withdrawal.
-    updateConsent(currentChoice() === 'analytics-granted' ? analyticsGranted : denied);
+  }
+
+  async function acceptAnalytics() {
+    const grant = Array.from(crypto.getRandomValues(new Uint32Array(4))).join('-');
+    const saved = await transaction('readwrite', store => {
+      if (pendingWithdrawals || !writeLocal({ grant, updatedAt: new Date().toISOString() })) return false;
+      store.put(grant, grantKey);
+      return true;
+    });
+    if (saved && !pendingWithdrawals) channel?.postMessage('sync');
+    await syncChoice();
+    return saved === true && choice === 'analytics-granted' && readLocal()?.grant === grant;
+  }
+
+  async function rejectAnalytics(previous = readLocal()?.grant, relay = true) {
+    temporary = previous || true;
+    ++readVersion;
+    applyChoice('analytics-denied');
+    const denial = { denied: true, updatedAt: new Date().toISOString() };
+    if (relay && readLocal(legacyKey)?.value === 'analytics-granted') {
+      try {
+        localStorage.setItem(legacyKey, JSON.stringify({ value: 'analytics-denied', updatedAt: denial.updatedAt }));
+      } catch (_) {
+        // Older documents can only observe a legacy withdrawal when that store is writable.
+      }
+    }
+    let savedLocal = false;
+    const savedDatabase = await transaction('readwrite', (store, grant) => {
+      const local = readLocal();
+      if (!relay && local?.grant !== previous) return false;
+      if (local?.grant === previous || !local?.grant) savedLocal = writeLocal(denial);
+      if (grant === previous || (!previous && !local?.grant)) {
+        store.delete(grantKey);
+        return true;
+      }
+      return false;
+    });
+    if (!savedLocal && savedDatabase === null && (readLocal()?.grant === previous || !readLocal()?.grant)) {
+      savedLocal = writeLocal(denial);
+    }
+    const saved = savedLocal || savedDatabase === true;
+    if (saved) channel?.postMessage('sync');
+    else if (relay && typeof previous === 'string') channel?.postMessage({ withdrawn: previous });
+    await syncChoice();
+    return saved;
+  }
+
+  if (channel) channel.onmessage = event => {
+    if (event.data === 'sync') return syncChoice();
+    const previous = event.data?.withdrawn;
+    if (typeof previous === 'string' && readLocal()?.grant === previous) rejectAnalytics(previous, false);
   };
 
-  // Retire the stale grant as soon as the primary store is writable again.
-  if (hasVeto()) saveChoice('analytics-denied');
-  const savedChoice = readChoice();
-  if (savedChoice === 'analytics-granted') {
-    updateConsent(analyticsGranted);
-  } else if (savedChoice === 'analytics-denied') {
-    updateConsent(denied);
-  }
-
-  window.addEventListener('storage', function (event) {
-    if (event.key !== storageKey && event.key !== null) return;
+  window.addEventListener('storage', event => {
+    if (event.key !== preferenceKey && event.key !== null) return;
     try {
-      if (event.storageArea !== localStorage) return;
-    } catch (_) { return; }
-    // Read the latest choice in case several tabs changed it before this event ran.
-    updateConsent(currentChoice() === 'analytics-granted' ? analyticsGranted : denied);
+      if (event.storageArea === localStorage) syncChoice();
+    } catch (_) {
+      // A suspended tab also reconciles when it becomes active again.
+    }
+  });
+  window.addEventListener('pageshow', syncChoice);
+  window.addEventListener('focus', syncChoice);
+  const ready = syncChoice();
+  window.SRBizConsent = Object.freeze({
+    acceptAnalytics: () => enqueueChoice(acceptAnalytics),
+    rejectAnalytics: () => {
+      // Deny now while persistence waits for any earlier choice from this tab.
+      pendingWithdrawals++;
+      applyChoice('analytics-denied');
+      return enqueueChoice(async () => {
+        try {
+          return await rejectAnalytics();
+        } finally {
+          pendingWithdrawals--;
+          await syncChoice();
+        }
+      });
+    },
+    current: () => choice,
+    ready
   });
 })();
 

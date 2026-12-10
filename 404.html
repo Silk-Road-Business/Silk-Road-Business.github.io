@@ -20,6 +20,18 @@ gtag('consent', 'default', {
   'wait_for_update': 500
 });
 </script>
+<script>
+(function () {
+const destination = new URL(location.pathname.startsWith('/en/') ? '/en/404.html' : '/404.html', location.origin);
+let origin = '';
+try {
+  const referrer = new URL(document.referrer);
+  if (referrer.protocol === 'https:' || referrer.protocol === 'http:') origin = referrer.origin + '/';
+} catch (_) {}
+gtag('set', {page_location: destination.href, page_referrer: origin});
+
+})();
+</script>
 <!-- bukit:analytics:google-consent:default:head:end --><!-- bukit:analytics:google-analytics:G-MCQMG3QT3X:head:start -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MCQMG3QT3X"></script>
 <script>
@@ -123,6 +135,7 @@ gtag('js', new Date());
   <script type="application/json" id="srbiz-ui-en">{
     "js_consent_accepted": "Analytics cookies accepted. You can change your choice anytime in Cookie settings in the footer.",
     "js_consent_rejected": "Analytics cookies declined. Basic visit statistics without cookies are still sent.",
+    "js_consent_accept_error": "Your browser could not save the analytics cookie setting. Your current choice has not changed.",
     "js_consent_storage_error": "Analytics cookies are off on this page, but your browser could not save the choice. Clear this site’s data to prevent an earlier grant from returning.",
     "js_consent_unchanged": "Cookie settings unchanged."
   }</script>

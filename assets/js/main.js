@@ -124,27 +124,38 @@
       }
     }
 
-    if (!window.SRBizConsent.current()) {
-      showConsentBanner();
-    }
+    window.SRBizConsent.ready.then(function () {
+      if (!window.SRBizConsent.current()) showConsentBanner();
+    });
 
-    function showStorageError() {
+    function showStorageError(message) {
       let error = consentBanner.querySelector('[role="alert"]');
       if (!error) {
         error = document.createElement('p');
         error.setAttribute('role', 'alert');
         consentBanner.appendChild(error);
       }
-      error.textContent = uiText('js_consent_storage_error', '本页已关闭分析 Cookie，但浏览器无法保存选择。请清除本站数据，避免下次访问恢复旧授权。');
+      error.textContent = message;
     }
 
-    consentAccept.addEventListener('click', function () {
-      if (window.SRBizConsent.acceptAnalytics() === false) return showStorageError();
+    let consentClick = 0;
+    consentAccept.addEventListener('click', async function () {
+      const click = ++consentClick;
+      const saved = await window.SRBizConsent.acceptAnalytics();
+      if (click !== consentClick) return;
+      if (saved === false) {
+        return showStorageError(uiText('js_consent_accept_error', '浏览器未能保存分析 Cookie 设置，当前选择未更新。'));
+      }
       hideConsentBanner(uiText('js_consent_accepted', '已同意分析 Cookie。您可以随时通过页脚中的 Cookie 设置修改选择。'));
     });
 
-    consentReject.addEventListener('click', function () {
-      if (window.SRBizConsent.rejectAnalytics() === false) return showStorageError();
+    consentReject.addEventListener('click', async function () {
+      const click = ++consentClick;
+      const saved = await window.SRBizConsent.rejectAnalytics();
+      if (click !== consentClick) return;
+      if (saved === false) {
+        return showStorageError(uiText('js_consent_storage_error', '本页已关闭分析 Cookie，但浏览器无法保存选择。请清除本站数据，避免下次访问恢复旧授权。'));
+      }
       hideConsentBanner(uiText('js_consent_rejected', '已拒绝分析 Cookie。启用统计的页面仍会发送不使用分析 Cookie 的基本访问统计。'));
     });
 
